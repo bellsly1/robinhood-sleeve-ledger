@@ -13,8 +13,8 @@
       }
     ],
     "previous_report_value": 57.77,
-    "previous_report_date": "2026-11-29T21:45Z",
-    "last_action": "2026-11-29T21:45Z (4:45pm ET Sun 11/29): market CLOSED (weekend; regular hours 9:30am-4pm ET Mon-Fri). Reconciled -- equity positions matched ledger exactly (KYMR 0.328277 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Market CLOSED -- skipped stock scanning/trading per rules; held KYMR as-is (still the only qualifying candidate, no scan run to find a stronger rotation target while closed). Crypto majors vs prior-close (open_price): BTC +0.08%, ETH -0.17%, SOL +0.33%, XRP -0.22% -- flat/mixed, and cash ($0.100932) is far below any pair's minimum order size regardless. No trade. Cash $0.100932, position KYMR 0.328277 sh (~$57.67 @ $175.66, last trade 11/27) -> ~$57.77 sleeve value."
+    "previous_report_date": "2026-11-29T23:46Z",
+    "last_action": "2026-11-29T23:46Z (6:46pm ET Sun 11/29): market CLOSED (weekend; regular hours 9:30am-4pm ET Mon-Fri). Reconciled -- equity positions matched ledger exactly (KYMR 0.328277 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Market CLOSED -- skipped stock scanning/trading per rules; held KYMR as-is (still the only qualifying candidate, no scan run to find a stronger rotation target while closed). Crypto majors vs prior-close (open_price): BTC +0.97%, ETH +0.64%, SOL +1.30%, XRP +0.42% -- broadly positive but cash ($0.100932) is far below any pair's minimum order size regardless. No trade. Cash $0.100932, position KYMR 0.328277 sh (~$57.67 @ $175.66, last trade 11/27) -> ~$57.77 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
