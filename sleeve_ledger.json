@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 63.82,
-    "previous_report_date": "2026-11-30T18:47Z",
-    "last_action": "2026-11-30T18:47Z (1:47pm ET Mon 11/30): market OPEN (regular hours). Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran Quality momentum scan (STOCK, %chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k) -- 25 candidates returned; SMMT remains overwhelmingly the strongest qualifier (+86.09% 1W, rel vol 16.79x, mkt cap $8.5B, avg vol 9.15M), well ahead of next-best LIND (+25.08% 1W, rel vol 28.5x, but thin mkt cap $2.1B) and ANT (+10.9% 1W, rel vol only 1.09x). Held SMMT, no rotation. Crypto majors vs prior-close (open_price): BTC -3.23%, ETH -2.73%, SOL -2.04%, XRP -1.97% -- all negative, no signal, and cash ($0.0995) is far below any pair's minimum order size regardless. No trade. Cash $0.099532, position SMMT 3.215083 sh (~$63.72 @ $19.82 last trade) -> ~$63.82 sleeve value."
+    "previous_report_value": 62.18,
+    "previous_report_date": "2026-11-30T19:46Z",
+    "last_action": "2026-11-30T19:46Z (2:46pm ET Mon 11/30): market OPEN (regular hours). Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran Quality momentum scan (STOCK, %chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k) -- 25 candidates returned; SMMT remains overwhelmingly the strongest qualifier (+81.23% 1W, rel vol 18.34x, mkt cap $8.50B, avg vol 9.16M), well ahead of next-best LIND (+25.01% 1W, rel vol 30.0x, but thin mkt cap $2.13B) and ANT (+10.51% 1W, rel vol only 1.23x). Held SMMT, no rotation. Crypto majors vs prior-close (open_price): BTC -3.65%, ETH -3.27%, SOL -2.30%, XRP -2.11% -- all negative, no signal, and cash ($0.0995) is far below any pair's minimum order size regardless. No trade. Cash $0.099532, position SMMT 3.215083 sh (~$62.08 @ $19.31 last trade) -> ~$62.18 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
