@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 57.55,
-    "previous_report_date": "2026-11-30T14:48Z",
-    "last_action": "2026-11-30T14:48Z (9:48am ET Mon 11/30): market OPEN (regular hours). Reconciled -- equity positions matched ledger exactly before trading (KYMR 0.328277 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran Quality momentum scan (STOCK, %chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k) -- KYMR no longer qualifies (this week's move vs last week's close ~flat, momentum already priced in last week); 11 candidates returned, most with relative volume <1.0 except SMMT (+66.98% 1W, rel vol 5.11x, mkt cap $8.5B, avg vol 9.15M) and LIND (+24.16% 1W, rel vol 12.69x, mkt cap $2.1B, thin avg vol ~807k). SMMT clearly strongest qualifying candidate (large liquid cap, biggest confirmed move+volume) -- rotated out of KYMR into SMMT. Sold KYMR 0.328277 sh @ $175.305 avg = $57.5486; bought SMMT $57.55 notional @ $17.90 avg = 3.215083 sh. Crypto majors vs prior-close (open_price): BTC -1.51%, ETH -1.88%, SOL -1.15%, XRP -0.87% -- all negative, no signal, and cash is far below any pair's minimum order size regardless. Cash $0.099532, position SMMT 3.215083 sh (~$57.45 @ $17.87 last trade) -> ~$57.55 sleeve value."
+    "previous_report_value": 63.82,
+    "previous_report_date": "2026-11-30T18:47Z",
+    "last_action": "2026-11-30T18:47Z (1:47pm ET Mon 11/30): market OPEN (regular hours). Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran Quality momentum scan (STOCK, %chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k) -- 25 candidates returned; SMMT remains overwhelmingly the strongest qualifier (+86.09% 1W, rel vol 16.79x, mkt cap $8.5B, avg vol 9.15M), well ahead of next-best LIND (+25.08% 1W, rel vol 28.5x, but thin mkt cap $2.1B) and ANT (+10.9% 1W, rel vol only 1.09x). Held SMMT, no rotation. Crypto majors vs prior-close (open_price): BTC -3.23%, ETH -2.73%, SOL -2.04%, XRP -1.97% -- all negative, no signal, and cash ($0.0995) is far below any pair's minimum order size regardless. No trade. Cash $0.099532, position SMMT 3.215083 sh (~$63.72 @ $19.82 last trade) -> ~$63.82 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
