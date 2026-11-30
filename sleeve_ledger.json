@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 70.14,
-    "previous_report_date": "2026-11-29T20:16Z",
-    "last_action": "2026-11-29T20:16Z (3:16pm ET Sun 11/29): market CLOSED (weekend; regular hours 9:30am-4pm ET Mon-Fri). Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; KYMR 0.328277 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Market CLOSED -- skipped stock scanning/trading per rules. BAC RSI(14,1d) = 42.86 (as of 11/27 close, unchanged -- no new session), not yet reverted above ~55 threshold -- held BAC as-is. Majors-only crypto scan (RSI<30 AND symbol ANY_OF allowlist) returned 0 results -- no major coin currently oversold, signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$70.03 @ $49.13 last trade 11/27) -> ~$70.14 sleeve value."
+    "previous_report_value": 70.21,
+    "previous_report_date": "2026-11-30T01:16Z",
+    "last_action": "2026-11-30T01:16Z (8:16pm ET Sun 11/29): market CLOSED (weekend; regular hours 9:30am-4pm ET Mon-Fri). Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; KYMR 0.328277 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Market CLOSED -- skipped stock scanning/trading per rules. BAC RSI(14,1d) = 42.86 (as of 11/27 close, still no new session since last check), not yet reverted above ~55 threshold -- held BAC as-is. Majors-only crypto scan (RSI<30 AND symbol ANY_OF allowlist) returned 0 results -- no major coin currently oversold, signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$70.11 @ $49.18 last non-reg trade) -> ~$70.21 sleeve value."
   }
 }
