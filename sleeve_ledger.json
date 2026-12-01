@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 75.60,
-    "previous_report_date": "2026-12-01T19:46Z",
-    "last_action": "2026-12-01T19:46Z (2:46pm ET Tue 12/1): market OPEN (since 9:30am). Re-ran 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k) -- 152 matches. SMMT still by far the strongest with %chg(1W)=+121.1% (next best BE +41.4%, CBRS +26.2%), so held without rotation -- no candidate clearly stronger. Crypto majors vs today's open: BTC +0.32%, ETH -0.53%, SOL +0.32%, XRP +0.74% -- mild/mixed, no decisive breakout; cash ($0.0995) is far below any pair's minimum order size regardless. Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. No trade. Cash $0.099532, position SMMT 3.215083 sh (~$75.50 @ $23.4843 last trade) -> ~$75.60 sleeve value."
+    "previous_report_value": 76.28,
+    "previous_report_date": "2026-12-01T20:46Z",
+    "last_action": "2026-12-01T20:46Z (3:46pm ET Tue 12/1): market OPEN (since 9:30am). Re-ran 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k) -- 153 matches. SMMT still by far the strongest with %chg(1W)=+122.9% (next best BE +41.3%, HUT +25.5%), so held without rotation -- no candidate clearly stronger. Crypto majors vs today's open: BTC +0.06%, ETH -0.71%, SOL +0.34%, XRP +0.97% -- mild/mixed, no decisive breakout; cash ($0.0995) is far below any pair's minimum order size regardless. Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. No trade. Cash $0.099532, position SMMT 3.215083 sh (~$76.18 @ $23.695 last trade) -> ~$76.28 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
