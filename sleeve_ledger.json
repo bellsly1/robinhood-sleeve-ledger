@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 70.03,
-    "previous_report_date": "2026-12-01T14:16Z",
-    "last_action": "2026-12-01T14:16Z (9:16am ET Tue 12/1): market CLOSED (opens 9:30am) -- stock scanning/trading skipped per rules, BAC held untouched without an RSI check. Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; SMMT 3.215083 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Majors-only crypto scan (RSI<30 AND symbol ANY_OF allowlist, reused saved scan 26f71be8-437a-4810-9e4b-e474874afff5) returned 0 results -- no major coin oversold, signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$69.92 @ $49.05 last non-reg trade) -> ~$70.03 sleeve value."
+    "previous_report_value": 69.76,
+    "previous_report_date": "2026-12-01T15:16Z",
+    "last_action": "2026-12-01T15:16Z (10:16am ET Tue 12/1): market OPEN (since 9:30am). Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; SMMT 3.215083 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Stock scan (quality oversold: STOCK, mkt cap >$2B, avg vol(10d) >500k, RSI<30, reused saved scan d2a11a6a-54b3-4b21-93c3-e05c4b95574d) returned 21 candidates (top: SNDK RSI 17.8, INTU RSI 29.7, MSTR RSI 27.8). Held BAC's own RSI checked directly: 40.6 -- below the ~55 reversion threshold, so reversion not yet complete; held without rotation (low-turnover, no completed signal). Majors-only crypto scan (RSI<30 AND symbol ANY_OF allowlist, reused saved scan fc355792-b977-4de3-8fc5-cffefd7e4b76) returned 0 results -- no major coin oversold, signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$69.66 @ $48.865 last trade) -> ~$69.76 sleeve value."
   }
 }
