@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 69.64,
-    "previous_report_date": "2026-12-02T07:15Z",
-    "last_action": "2026-12-02T07:15Z (2:15am ET Wed 12/2): market CLOSED (closed 4:00pm ET 12/1, reopens 9:30am ET) -- skipped stock scan/trading per rules; BAC RSI(14,1d) checked anyway for logging = 40.6, unchanged from last run, not yet reverted above ~55. Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; SMMT 3.215083 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Majors-only crypto scan (RSI<30 AND symbol ANY_OF allowlist, reused saved scan 26f71be8-437a-4810-9e4b-e474874afff5) returned 0 results -- no major coin oversold, signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$69.54 @ $48.78 last non-reg trade) -> ~$69.64 sleeve value."
+    "previous_report_value": 70.07,
+    "previous_report_date": "2026-12-02T16:16Z",
+    "last_action": "2026-12-02T16:16Z (11:16am ET Wed 12/2): market OPEN. Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; SMMT 3.215083 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Stock scan (reused saved scan 'Oversold quality stocks (RSI<30)', mkt cap>2B, avg vol10d>500k, RSI<30): 18 results (SNDK, WSM, EMBJ, NTNX, HALO, CBSH, CTVA, CAI, ACIW, HWC, SNEX, FBP, CVI, SFNC, FHB, GDS, CLMT, IEP), none held. Checked current BAC RSI(14,1d) = 40.36 (last close 12/1) -- not yet reverted above ~55, so held, no rotation. Majors-only crypto scan (reused saved scan 26f71be8-437a-4810-9e4b-e474874afff5) returned 0 results -- no major coin oversold, signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$69.96 @ $49.08 last trade) -> ~$70.07 sleeve value."
   }
 }
