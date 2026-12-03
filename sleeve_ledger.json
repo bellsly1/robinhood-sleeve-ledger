@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 68.08,
-    "previous_report_date": "2026-12-03T18:16Z",
-    "last_action": "2026-12-03T18:16Z (1:16pm ET Thu 12/3): market OPEN. Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; SMMT 3.215083 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran 'Oversold quality stocks (RSI<30)' scan (STOCK, mkt cap >$2B, avg vol(10d) >500k): 20 matches (top: SNDK RSI 18.1, NOW RSI 29.8, WSM RSI 26.3, NTNX RSI 25.1, etc.) but already holding BAC, not in cash -- no rotation out of an existing signal into a new one. BAC's own RSI(14,1d) = 39.98 -- below the ~55 reversion-complete threshold, so held (no profit-take). Majors-only crypto scan (reused saved scan 'Oversold majors-only crypto (RSI<30)') returned 0 results -- no major coin oversold, signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$67.97 @ $47.685 last trade) -> ~$68.08 sleeve value."
+    "previous_report_value": 68.01,
+    "previous_report_date": "2026-12-03T20:16Z",
+    "last_action": "2026-12-03T20:16Z (3:16pm ET Thu 12/3): market OPEN. Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; SMMT 3.215083 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran 'Oversold quality stocks (RSI<30)' scan (STOCK, mkt cap >$2B, avg vol(10d) >500k): 20 matches (top: SNDK RSI 18.1, NOW RSI 29.8, WSM RSI 26.3, NTNX RSI 25.1, etc.) but already holding BAC, not in cash -- no rotation out of an existing signal into a new one. BAC's own RSI(14,1d) = 39.28 -- below the ~55 reversion-complete threshold, so held (no profit-take). Majors-only crypto scan (reused saved scan 'Oversold majors-only crypto (RSI<30)') returned 0 results -- no major coin oversold, signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$67.90 @ $47.635 last trade) -> ~$68.01 sleeve value."
   }
 }
