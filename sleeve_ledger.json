@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 91.12,
-    "previous_report_date": "2026-12-03T20:46Z",
-    "last_action": "2026-12-03T20:46Z (3:46pm ET Thu 12/3): market OPEN. Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran 'Quality momentum scan' (STOCK, %Chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k): 237 matches; SMMT still the top candidate by far (1W chg +166% vs next-best +41% BE), so held -- no rotation (nothing clearly stronger). Crypto majors vs today's open: BTC -11.6%, ETH -2.8%, SOL -4.4%, XRP -7.8% -- all down, no breakout signal, and cash ($0.0995) is far below any pair's minimum regardless. No trade. Cash $0.099532, position SMMT 3.215083 sh (~$91.02 @ $28.31 last trade) -> ~$91.12 sleeve value."
+    "previous_report_value": 91.05,
+    "previous_report_date": "2026-12-03T21:46Z",
+    "last_action": "2026-12-03T21:46Z (4:46pm ET Thu 12/3): market CLOSED (after 4:00pm ET). Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Stock scanning/trading skipped per market-hours rule. Crypto majors vs today's open: BTC -8.3%, ETH -0.4%, SOL -1.3%, XRP -5.8% -- all down, no breakout signal, and cash ($0.0995) is far below any pair's minimum regardless. No trade. Cash $0.099532, position SMMT 3.215083 sh (~$90.95 @ $28.29 last trade) -> ~$91.05 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
