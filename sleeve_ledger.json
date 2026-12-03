@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 87.26,
-    "previous_report_date": "2026-12-03T12:46Z",
-    "last_action": "2026-12-03T12:46Z (7:46am ET Thu 12/3): market CLOSED (outside 9:30am-4:00pm ET) -- skipped stock scan/trading per rule. Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto majors vs today's open: BTC -12.53%, ETH -8.48%, SOL -10.73%, XRP -7.11% -- all down sharply, no breakout signal, and cash ($0.0995) is far below any pair's minimum regardless. No trade. Cash $0.099532, position SMMT 3.215083 sh (~$87.16 @ $27.11 last non-reg trade) -> ~$87.26 sleeve value."
+    "previous_report_value": 87.60,
+    "previous_report_date": "2026-12-03T13:46Z",
+    "last_action": "2026-12-03T13:46Z (8:46am ET Thu 12/3): market CLOSED (outside 9:30am-4:00pm ET) -- skipped stock scan/trading per rule. Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto majors vs today's open: BTC -11.49%, ETH -6.59%, SOL -8.99%, XRP -6.83% -- all down sharply, no breakout signal, and cash ($0.0995) is far below any pair's minimum regardless. No trade. Cash $0.099532, position SMMT 3.215083 sh (~$87.50 @ $27.2165 last non-reg trade) -> ~$87.60 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
