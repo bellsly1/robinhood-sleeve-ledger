@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 92.21,
-    "previous_report_date": "2026-12-04T14:46Z",
-    "last_action": "2026-12-04T14:46Z (9:46am ET Fri 12/4): market OPEN. Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved momentum scan 'Quality momentum scan' (178 STOCK matches, mkt cap>2B, %chg1W>8%, avgvol10>500k): SMMT led the field at +169% (1W close), next-best QNT only +67% -- held position clearly strongest, no rotation. Relative volume low market-wide (~16min into session) so no candidate met the rel-vol>1.0 preference; not treated as disqualifying given SMMT's outsized 1W momentum lead. Crypto majors vs today's open all negative: BTC -0.89%, ETH -0.97%, SOL -3.81%, XRP -3.47% -- no signal, and cash ($0.099532) is far below any pair's minimum regardless. No trade -- held SMMT. Cash $0.099532, position SMMT 3.215083 sh (~$92.11 @ $28.6483 last trade) -> ~$92.21 sleeve value."
+    "previous_report_value": 90.05,
+    "previous_report_date": "2026-12-04T15:46Z",
+    "last_action": "2026-12-04T15:46Z (10:46am ET Fri 12/4): market OPEN. Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved momentum scan 'Quality momentum scan' (179 STOCK matches, mkt cap>2B, %chg1W>8%, avgvol10>500k): SMMT still led the field at +163% (1W close), next-best QNT only +69% -- held position clearly strongest, no rotation. SMMT relative volume low (0.23) but not disqualifying given its outsized 1W momentum lead, consistent with prior runs. Crypto majors vs today's open all negative: BTC -1.17%, ETH -1.02%, SOL -4.62%, XRP -4.40% -- no signal, and cash ($0.099532) is far below any pair's minimum regardless. No trade -- held SMMT. Cash $0.099532, position SMMT 3.215083 sh (~$89.95 @ $27.978 last trade) -> ~$90.05 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
