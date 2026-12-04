@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 66.63,
-    "previous_report_date": "2026-12-04T17:16Z",
-    "last_action": "2026-12-04T17:16Z (12:16pm ET Fri 12/4): market OPEN. Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; SMMT 3.215083 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran saved stock scan 'Oversold quality stocks (RSI<30)' (mkt cap>2B, avgvol10>500k, RSI<30 STOCK): 35 matches (e.g. SNDK RSI 19.2, CBSH RSI 21.3, FBP RSI 22.4), none of them BAC. Checked held BAC's own RSI(14,1d): 34.84 (as of 12/3 close) -- still below the ~55 reversion threshold, so no profit-taking signal yet; held, no rotation (not in cash to rotate anyway). Majors-only crypto scan (reused saved scan 'Oversold majors-only crypto (RSI<30)') returned 0 results -- no major coin oversold, signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$66.52 @ $46.665 last trade) -> ~$66.63 sleeve value."
+    "previous_report_value": 66.42,
+    "previous_report_date": "2026-12-04T20:16Z",
+    "last_action": "2026-12-04T20:16Z (3:16pm ET Fri 12/4): market OPEN. Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; SMMT 3.215083 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran saved stock scan 'Oversold quality stocks (RSI<30)' (mkt cap>2B, avgvol10>500k, RSI<30 STOCK): 35 matches (e.g. SNDK RSI 19.2, EMBJ RSI 20.6, CBSH RSI 21.3), none of them BAC. Checked held BAC's own RSI(14,1d): 34.84 (as of 12/3 close) -- still below the ~55 reversion threshold, so no profit-taking signal yet; held, no rotation (not in cash to rotate anyway). Majors-only crypto scan (reused saved scan 'Oversold majors-only crypto (RSI<30)') returned 0 results -- no major coin oversold, signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$66.31 @ $46.518 last trade) -> ~$66.42 sleeve value."
   }
 }
