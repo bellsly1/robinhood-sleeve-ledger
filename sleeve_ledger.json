@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 87.59,
-    "previous_report_date": "2026-12-07T14:47Z",
-    "last_action": "2026-12-07T14:47Z (9:47am ET Mon 12/7): market OPEN. Reconciled -- equity positions matched ledger exactly (SMMT 3.215083 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved 'Quality momentum scan' (STOCK, %Chg(1W,close)>8%, mkt cap>$2B, avg vol(10d)>500k): SMMT no longer qualifies (down ~4.6% intraday, ~-5.4% on the week) -- clear breakdown, not marginal. 3 candidates matched: SHOP (+9.2%WoW, relvol 0.36), RBLX (+10.0%WoW, relvol 0.40), MOD (+38.2%WoW, relvol 0.73, mktcap $7.6B). Rotated: SOLD SMMT 3.215083 sh @ $27.45 avg (filled, $88.254 proceeds) -> BOUGHT MOD $88.26 notional, 0.451284 sh @ $195.575 avg (filled) -- MOD clearly strongest momentum+relvol signal. Crypto vs prior-day open: BTC -1.55%, ETH -1.47%, SOL -1.29%, XRP +0.22% -- no action (near-flat/mixed, and cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$87.49 @ $193.92 last) -> ~$87.59 sleeve value."
+    "previous_report_value": 88.09,
+    "previous_report_date": "2026-12-07T16:46Z",
+    "last_action": "2026-12-07T16:46Z (11:46am ET Mon 12/7): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved 'Quality momentum scan' (STOCK, %Chg(1W,close)>8%, mkt cap>$2B, avg vol(10d)>500k): MOD still clearly qualifies and dominates -- +36.7% WoW, relvol 1.73, mktcap $7.6B, vs next-best SM (+9.5%WoW, relvol 1.42) and AGLT (+11.6%WoW, relvol 0.76). No rotation -- held position remains the strongest signal, not marginal. Crypto vs prior-day open: BTC -0.01%, ETH -1.87%, SOL -2.29%, XRP +1.24% -- no action (mixed/weak, and cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$88.00 @ $194.99 last) -> ~$88.09 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
