@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 66.77,
-    "previous_report_date": "2026-12-07T04:15Z",
-    "last_action": "2026-12-07T04:15Z (11:15pm ET Sun 12/6): market CLOSED (weekend) -- skipped stock scanning/trading per routine. Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; SMMT 3.215083 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran saved majors-only crypto scan 'Oversold majors-only crypto (RSI<30)' (CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- no major coin oversold, crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$66.66 @ $46.77 last non-reg trade) -> ~$66.77 sleeve value."
+    "previous_report_value": 66.69,
+    "previous_report_date": "2026-12-07T07:16Z",
+    "last_action": "2026-12-07T07:16Z (2:16am ET Mon 12/7): market CLOSED (pre-open) -- skipped stock scanning/trading per routine. Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; SMMT 3.215083 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. BAC RSI(14,1d) = 31.35 (last close Fri 12/4) -- still below neutral, reversion not yet realized, continue holding. Ran saved majors-only crypto scan 'Oversold majors-only crypto (RSI<30)' (CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- no major coin oversold, crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$66.58 @ $46.71 last non-reg trade) -> ~$66.69 sleeve value."
   }
 }
