@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 88.4266,
-    "previous_report_date": "2026-12-07T18:46Z",
-    "last_action": "2026-12-07T18:46Z (1:46pm ET Mon 12/7): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved 'Quality momentum scan' (STOCK, %Chg(1W,close)>8%, mkt cap>$2B, avg vol(10d)>500k): MOD still clearly dominates -- +36.8% WoW, relvol 2.13, mktcap $7.6B, vs next-best BLSH (+13.4% WoW, relvol 0.54) and SM (+8.9% WoW, relvol 2.00). No rotation -- held position remains the strongest signal, not marginal. Crypto vs prior-day open: BTC +0.79%, ETH -0.81%, SOL -2.25%, XRP +1.65% -- no action (mixed/weak, and cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$88.33 @ $195.735 last) -> ~$88.43 sleeve value."
+    "previous_report_value": 86.9951,
+    "previous_report_date": "2026-12-07T19:45Z",
+    "last_action": "2026-12-07T19:45Z (2:45pm ET Mon 12/7): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved 'Quality momentum scan' (STOCK, %Chg(1W,close)>8%, mkt cap>$2B, avg vol(10d)>500k): MOD still clearly dominates -- +35.3% WoW, relvol 2.28, mktcap $7.6B, vs next-best BLSH (+13.5% WoW, relvol 0.66, mktcap $2.65B, below relvol threshold). No rotation -- held position remains the strongest signal, not marginal. Crypto vs prior-day open: BTC +0.45%, ETH -1.54%, SOL -3.48%, XRP +1.31% -- no action (mixed/weak, and cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$86.90 @ $192.565 last) -> ~$86.99 sleeve value (down from ~$88.43 on intraday pullback in MOD; avg cost $195.58/sh, still near breakeven)."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
