@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 86.86,
-    "previous_report_date": "2026-12-08T14:45Z",
-    "last_action": "2026-12-08T14:45Z (9:45am ET Tue 12/8): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg(1W,close)>8%, mktcap>$2B, avgvol(10d)>500k): 8 matches (CMCSA, RBLX, CHTR, MOD, SM, VSXY, MMSI, BLSH). MOD itself is the strongest by 1W % change (+34.8%, vs next-best CHTR +16.7%/BLSH +17.7%), so held MOD rather than rotate -- all candidates' relative volume well under 1.0 (low-conviction signal environment). Crypto vs today's open: BTC -0.59%, ETH -1.10%, SOL -0.46%, XRP +0.26% -- broadly flat/negative, no standout leader -- no action (cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$86.76 @ $192.26) -> ~$86.86 sleeve value; avg cost $195.58/sh, currently below breakeven."
+    "previous_report_value": 88.25,
+    "previous_report_date": "2026-12-08T15:46Z",
+    "last_action": "2026-12-08T15:46Z (10:46am ET Tue 12/8): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg(1W,close)>8%, mktcap>$2B, avgvol(10d)>500k): 9 matches (CMCSA, RBLX, BR, CHTR, BAH, MOD, MMSI, BLSH, ATEN). MOD remains the strongest held candidate by 1W % change (+36.9%, vs next-best CHTR +17.8%/BLSH +15.4%), so held rather than rotate -- all candidates' relative volume well under 1.0 (low-conviction signal environment). Crypto vs today's open: BTC -1.33%, ETH -1.90%, SOL -1.29%, XRP -0.78% -- broadly negative across the board, no standout leader -- no action (cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$88.15 @ $195.335) -> ~$88.25 sleeve value; avg cost $195.58/sh, just below breakeven."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
