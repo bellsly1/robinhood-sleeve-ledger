@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 86.14,
-    "previous_report_date": "2026-12-08T08:46Z",
-    "last_action": "2026-12-08T08:46Z (3:46am ET Tue 12/8): market CLOSED (regular hours 9:30am-4:00pm ET) -- skipped stock scanning/trading per rules. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held MOD (no new scan outside market hours; prior scan still stands as strongest signal). Crypto vs today's open: BTC +0.58%, ETH -0.26%, SOL -0.09%, XRP -0.16% -- mixed/flat, no clear leader -- no action (cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$86.05 @ $190.67 last non-reg) -> ~$86.14 sleeve value; avg cost $195.58/sh, still below breakeven."
+    "previous_report_value": 86.79,
+    "previous_report_date": "2026-12-08T09:46Z",
+    "last_action": "2026-12-08T09:46Z (4:46am ET Tue 12/8): market CLOSED (regular hours 9:30am-4:00pm ET) -- skipped stock scanning/trading per rules. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held MOD (no new scan outside market hours; prior scan still stands as strongest signal). Crypto vs today's open: BTC +1.12%, ETH +0.53%, SOL +1.05%, XRP +0.35% -- broadly positive but mild, no standout leader -- no action (cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$86.70 @ $192.12 last non-reg) -> ~$86.79 sleeve value; avg cost $195.58/sh, still below breakeven."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
