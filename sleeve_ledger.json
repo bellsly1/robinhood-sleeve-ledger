@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 92.43,
-    "previous_report_date": "2026-12-08T21:45Z",
-    "last_action": "2026-12-08T21:45Z (4:45pm ET Tue 12/8): market CLOSED (after 4pm ET). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Skipped stock scan (market closed, equity orders would be rejected); held existing MOD position -- last intraday scan (3:45pm run) still showed MOD as by far the strongest 1W momentum candidate. Crypto vs today's open: BTC +0.48%, ETH -0.65%, SOL +0.53%, XRP +0.09% -- no standout leader -- no action (cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$92.34 @ $204.61 after-hours) -> ~$92.43 sleeve value."
+    "previous_report_value": 113.93,
+    "previous_report_date": "2026-12-08T23:45Z",
+    "last_action": "2026-12-08T23:45Z (6:45pm ET Tue 12/8): market CLOSED (after 4pm ET). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Skipped stock scan (market closed, equity orders would be rejected); held existing MOD position -- can't trade it anyway after-hours. NOTE: MOD spiked sharply in after-hours trading on real volume -- regular session closed ~$204.66 (prev close $189.06, already +8.2% on the day) then jumped further to ~$250-253 post-4pm (confirmed via 5-min bars, volume in the thousands per bar, not a stale/erroneous print) -- +33% vs yesterday's close. Marked position to the latest after-hours trade ($252.25); will need to confirm this holds at tomorrow's open before treating it as locked-in. Crypto vs today's open: BTC +0.54%, ETH -0.51%, SOL +0.82%, XRP +0.18% -- no standout leader -- no action (cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$113.84 @ $252.25 after-hours) -> ~$113.93 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
