@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 93.16,
-    "previous_report_date": "2026-12-08T20:45Z",
-    "last_action": "2026-12-08T20:45Z (3:45pm ET Tue 12/8): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg(1W,close)>8%, mktcap>$2B, avgvol(10d)>500k): 17 matches (APP, CMCSA, RBLX, AXON, COIN, BR, CHTR, MOD, AAON, MMSI, LFTO, LUMN, BWLP, ECO, BLSH, UNFI, ATEN). MOD remains by far the strongest candidate by 1W % change (+44.6%, vs next-best CHTR +18.8%), so held rather than rotate. Crypto vs today's open: BTC +0.58%, ETH -0.66%, SOL +0.36%, XRP -0.22% -- no standout leader -- no action (cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$93.07 @ $206.225) -> ~$93.16 sleeve value; avg cost $195.58/sh, now above breakeven."
+    "previous_report_value": 92.43,
+    "previous_report_date": "2026-12-08T21:45Z",
+    "last_action": "2026-12-08T21:45Z (4:45pm ET Tue 12/8): market CLOSED (after 4pm ET). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Skipped stock scan (market closed, equity orders would be rejected); held existing MOD position -- last intraday scan (3:45pm run) still showed MOD as by far the strongest 1W momentum candidate. Crypto vs today's open: BTC +0.48%, ETH -0.65%, SOL +0.53%, XRP +0.09% -- no standout leader -- no action (cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$92.34 @ $204.61 after-hours) -> ~$92.43 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
