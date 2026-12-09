@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 113.83,
-    "previous_report_date": "2026-12-09T19:46Z",
-    "last_action": "2026-12-09T19:46Z (2:46pm ET Wed 12/9): market OPEN (regular hours). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran saved momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change(1W,close)>8%, mkt cap>$2B, avg vol(10d)>500k): 30 matches. Held MOD -- remains by far the strongest candidate (1W %chg +76.8%, today +23.2%, rel vol 3.71x, mkt cap $10.9B), well ahead of next-best (MBX +28.8% 1W/+59.6% today, mkt cap $2.4B; AVAV +34.5%/CHWY +28.9% 1W) -- clear leader, no churn. Crypto vs today's open: BTC +4.63%, ETH +4.32%, SOL +2.78%, XRP +1.64% -- positive but far behind MOD, and cash too small to trade regardless ($0.09356). No action. Cash $0.09356, position MOD 0.451284 sh (~$113.74 @ $252.02) -> ~$113.83 sleeve value."
+    "previous_report_value": 113.68,
+    "previous_report_date": "2026-12-09T20:46Z",
+    "last_action": "2026-12-09T20:46Z (3:46pm ET Wed 12/9): market OPEN (regular hours). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran saved momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change(1W,close)>8%, mkt cap>$2B, avg vol(10d)>500k): 33 matches. Held MOD -- remains by far the strongest candidate (1W %chg +76.5%, today +23.0%, rel vol 4.12x, mkt cap $10.9B), well ahead of next-best (MBX +61.5% today/+30.4% 1W, mkt cap $2.4B; AVAV +33.0%/+33.7% 1W, mkt cap $5.3B; CHWY +27.1%/+29.4% 1W) -- clear leader, no churn. Crypto vs today's open: BTC +5.27%, ETH +5.17%, SOL +3.55%, XRP +2.92% -- positive but far behind MOD, and cash too small to trade regardless ($0.09356). No action. Cash $0.09356, position MOD 0.451284 sh (~$113.59 @ $251.705) -> ~$113.68 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
