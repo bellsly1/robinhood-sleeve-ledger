@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 113.30,
-    "previous_report_date": "2026-12-09T05:46Z",
-    "last_action": "2026-12-09T05:46Z (12:45am ET Wed 12/9): market CLOSED (overnight, before 9:30am ET open). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Skipped stock scan (market closed); held existing MOD position -- can't trade overnight anyway. MOD last trade (non-regular) $250.85 as of 12:44am ET (bid $250.47/ask $251.00) vs regular-session close $204.57 -- the ~22% after-hours jump remains unconfirmed until market open. Crypto vs today's open: BTC +0.17%, ETH -0.13%, SOL -0.06%, XRP -0.23% -- all flat/mild, no clear standout -- no action (cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$113.20 @ $250.85) -> ~$113.30 sleeve value."
+    "previous_report_value": 113.15,
+    "previous_report_date": "2026-12-09T06:46Z",
+    "last_action": "2026-12-09T06:46Z (1:46am ET Wed 12/9): market CLOSED (overnight, before 9:30am ET open). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Skipped stock scan (market closed); held existing MOD position -- can't trade overnight anyway. MOD last trade (non-regular) $250.52 as of 1:43am ET (bid $250.55/ask $250.99) vs regular-session close $204.57 -- the ~22% after-hours jump remains unconfirmed until market open. Crypto vs today's open: BTC -0.16%, ETH -0.59%, SOL -0.35%, XRP -0.61% -- all mildly negative, no standout -- no action (cash negligible regardless). Cash $0.09356, position MOD 0.451284 sh (~$113.06 @ $250.52) -> ~$113.15 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
