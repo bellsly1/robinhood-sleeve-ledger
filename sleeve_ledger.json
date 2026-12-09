@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 114.5,
-    "previous_report_date": "2026-12-09T12:46Z",
-    "last_action": "2026-12-09T12:46Z (7:46am ET Wed 12/9): market CLOSED (overnight, before 9:30am ET open). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Skipped stock scan (market closed); held existing MOD position -- can't trade overnight anyway, and cash is negligible regardless. MOD last trade (non-regular) $253.51 as of 7:45am ET (bid $253.40/ask $253.48) vs regular-session close $204.57/$204.66 -- the ~23.8% after-hours jump persists, still widening versus prior runs ($251.91, $252.75, $253.24). Crypto vs today's open: BTC +3.78%, ETH +2.90%, SOL +3.77%, XRP +2.28% -- broadly positive, BTC/SOL modestly ahead but not a decisive standout, and cash too small to trade anyway -- no action. Cash $0.09356, position MOD 0.451284 sh (~$114.41 @ $253.51) -> ~$114.50 sleeve value."
+    "previous_report_value": 114.23,
+    "previous_report_date": "2026-12-09T13:45Z",
+    "last_action": "2026-12-09T13:45Z (8:45am ET Wed 12/9): market CLOSED (overnight, before 9:30am ET open). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Skipped stock scan (market closed); held existing MOD position -- can't trade overnight anyway, and cash is negligible regardless. MOD last trade (non-regular) $252.92 as of 8:45am ET (bid $252.90/ask $252.98) vs regular-session close $204.57/$204.66 -- the ~23.6% after-hours jump persists, roughly flat vs prior runs ($251.91, $252.75, $253.24, $253.51). Crypto vs today's open: BTC +4.48%, ETH +3.82%, SOL +4.65%, XRP +2.82% -- broadly positive, no decisive standout, and cash too small to trade anyway -- no action. Cash $0.09356, position MOD 0.451284 sh (~$114.14 @ $252.92) -> ~$114.23 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
