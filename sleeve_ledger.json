@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 66.35,
-    "previous_report_date": "2026-12-08T20:16Z",
-    "last_action": "2026-12-08T20:16Z (3:16pm ET Tue 12/8): market OPEN. Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; MOD 0.451284 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran saved stock scan 'Oversold quality stocks (RSI<30)' (scan_id 8bd0d86d-972b-4601-ac8c-d5956da1d416; STOCK, mktcap>$2B, avgvol(10d)>500k, RSI(14,1d)<30): 56 matches (CRM, NOW, TEAM, MSTR, NTNX, etc.), BAC not among them. Checked held BAC's own RSI directly: 30.29 (as of 12/7 close, same reading as last check -- today's bar not yet closed) -- still oversold, well below the ~55 reversion/take-profit threshold, so reversion not yet realized -- held, no rotation. Ran saved majors-only crypto scan 'Oversold majors-only crypto (RSI<30)' (scan_id 9a029e21-6231-45d2-9b2c-91d25c60ffdc; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- no major coin oversold, crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$66.24 @ $46.47) -> ~$66.35 sleeve value."
+    "previous_report_value": 66.41,
+    "previous_report_date": "2026-12-09T03:20Z",
+    "last_action": "2026-12-09T03:20Z (10:20pm ET Tue 12/8): market CLOSED (after 4pm ET). Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; MOD 0.451284 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Skipped stock scan (market closed). Checked held BAC's own RSI directly: 30.93 (as of 12/8 close) -- still oversold, well below the ~55 reversion/take-profit threshold, so reversion not yet realized -- held, no rotation. Ran saved majors-only crypto scan (scan_id 9a029e21-6231-45d2-9b2c-91d25c60ffdc; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- no major coin oversold, crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$66.31 @ $46.515) -> ~$66.41 sleeve value."
   }
 }
