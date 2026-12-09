@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 114.16,
-    "previous_report_date": "2026-12-09T09:45Z",
-    "last_action": "2026-12-09T09:45Z (4:45am ET Wed 12/9): market CLOSED (overnight, before 9:30am ET open). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Skipped stock scan (market closed); held existing MOD position -- can't trade overnight anyway, and cash is negligible regardless. MOD last trade (non-regular) $252.75 as of 4:44am ET (bid $252.55/ask $252.75) vs regular-session close $204.57 -- the ~23.6% after-hours jump remains unconfirmed until market open, now slightly wider than the prior run's $251.91. Crypto vs today's open: BTC +1.35%, ETH +0.99%, SOL +0.88%, XRP +0.95% -- broadly positive, BTC marginally ahead but not a clear standout, and cash too small to trade anyway -- no action. Cash $0.09356, position MOD 0.451284 sh (~$114.06 @ $252.75) -> ~$114.16 sleeve value."
+    "previous_report_value": 114.38,
+    "previous_report_date": "2026-12-09T10:46Z",
+    "last_action": "2026-12-09T10:46Z (5:46am ET Wed 12/9): market CLOSED (overnight, before 9:30am ET open). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Skipped stock scan (market closed); held existing MOD position -- can't trade overnight anyway, and cash is negligible regardless. MOD last trade (non-regular) $253.24 as of 5:43am ET (bid $253.00/ask $253.24) vs regular-session close $204.57 -- the ~23.8% after-hours jump remains unconfirmed until market open, still widening versus prior runs ($251.91, $252.75). Crypto vs today's open: BTC +2.18%, ETH +1.59%, SOL +1.56%, XRP +1.69% -- broadly positive, BTC modestly ahead but not a decisive standout, and cash too small to trade anyway -- no action. Cash $0.09356, position MOD 0.451284 sh (~$114.28 @ $253.24) -> ~$114.38 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
