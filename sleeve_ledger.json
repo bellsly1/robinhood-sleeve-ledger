@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 114.12,
-    "previous_report_date": "2026-12-10T15:46Z",
-    "last_action": "2026-12-10T15:46Z (10:45am ET Thu 12/10): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k): MOD still clearly qualifies and dominates (1W change +77.2%, next-best candidate ~35.7%) -- held, no rotation (not a marginal edge). Crypto majors all weak vs today's open (BTC -2.1%, ETH -1.0%, SOL -2.2%, XRP -1.6%) -- no momentum signal, and cash ($0.09356) is far below any tradable minimum regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$114.03 @ $252.67) -> ~$114.12 sleeve value."
+    "previous_report_value": 114.04,
+    "previous_report_date": "2026-12-10T16:46Z",
+    "last_action": "2026-12-10T16:46Z (11:46am ET Thu 12/10): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k): MOD still clearly qualifies and dominates (1W change +77.1%, next-best candidate ~35.3%) -- held, no rotation (not a marginal edge). Crypto majors all weak vs today's open (BTC -2.3%, ETH -0.7%, SOL -2.7%, XRP -2.3%) -- no momentum signal, and cash ($0.09356) is far below any tradable minimum regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$113.94 @ $252.49) -> ~$114.04 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
