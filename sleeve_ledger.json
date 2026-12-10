@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 113.55,
-    "previous_report_date": "2026-12-10T00:46Z",
-    "last_action": "2026-12-10T00:46Z (7:46pm ET Wed 12/9): market CLOSED (regular hours ended) -- stock scanning skipped per rules. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held MOD -- still far stronger than crypto momentum: MOD after-hours +22.9% vs previous close ($204.57->$251.41); BTC +5.11%, ETH +5.39%, SOL +3.44%, XRP +2.66% vs today's open. Cash too small to trade regardless ($0.09356). No action. Cash $0.09356, position MOD 0.451284 sh (~$113.46 @ $251.41 after-hours) -> ~$113.55 sleeve value."
+    "previous_report_value": 112.87,
+    "previous_report_date": "2026-12-10T02:46Z",
+    "last_action": "2026-12-10T02:46Z (9:46pm ET Wed 12/9): market CLOSED -- stock scanning/trading skipped per rules (equity market orders would be rejected). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held MOD -- no equity sell is executable outside market hours regardless of signal. Noted for context: MOD after-hours ~flat/-0.4% vs prior close ($251.00->$249.89) while crypto majors ran +2-4% (BTC +2.88%, ETH +4.01%, SOL +2.28%, XRP +2.24% vs today's open) -- a rotation case to revisit once equity hours reopen, but cash is too small ($0.09356) to trade regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$112.78 @ $249.89 after-hours) -> ~$112.87 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
