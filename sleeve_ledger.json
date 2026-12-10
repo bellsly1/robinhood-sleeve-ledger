@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 113.14,
-    "previous_report_date": "2026-12-10T06:45Z",
-    "last_action": "2026-12-10T06:45Z (1:45am ET Thu 12/10): market CLOSED -- stock scanning/trading skipped per rules (equity market orders would be rejected). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held MOD -- no equity sell executable outside market hours regardless, and cash ($0.09356) is far below any tradable minimum regardless of session. Crypto majors mixed/flat vs today's open (BTC -0.08%, ETH +0.49%, SOL -0.07%, XRP +0.06%) -- no clear momentum signal, and cash is insufficient to open any crypto position regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$113.05 @ $250.50) -> ~$113.14 sleeve value."
+    "previous_report_value": 113.44,
+    "previous_report_date": "2026-12-10T07:46Z",
+    "last_action": "2026-12-10T07:46Z (2:45am ET Thu 12/10): market CLOSED -- stock scanning/trading skipped per rules (equity market orders would be rejected). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held MOD -- no equity sell executable outside market hours regardless, and cash ($0.09356) is far below any tradable minimum regardless of session. Crypto majors mixed/weak vs today's open (BTC -0.55%, ETH +0.34%, SOL -0.22%, XRP -0.10%) -- no clear momentum signal, and cash is insufficient to open any crypto position regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$113.34 @ $251.16) -> ~$113.44 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
