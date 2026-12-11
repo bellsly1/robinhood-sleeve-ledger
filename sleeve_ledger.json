@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 114.47,
-    "previous_report_date": "2026-12-11T14:46Z",
-    "last_action": "2026-12-11T14:46Z (9:46am ET Fri 12/11): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k): 30 matches. MOD still in results with %Chg(1W)=77.7%, far above every other candidate -- clearly the strongest, so held (no rotation; relative volume readings were all <1 across the board this early in the session, likely a partial-day artifact, not a real signal). Crypto momentum vs today's open: BTC -1.63%, ETH -2.02%, SOL -2.64%, XRP -2.64% -- all negative, no breakout, and cash ($0.09356) is far below any tradable minimum regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$114.38 @ $253.46) -> ~$114.47 sleeve value."
+    "previous_report_value": 114.54,
+    "previous_report_date": "2026-12-11T15:46Z",
+    "last_action": "2026-12-11T15:46Z (10:46am ET Fri 12/11): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k): 50 matches. MOD still in results with %Chg(1W)=77.9%, still far above every other candidate (next-best ~32%) -- clearly the strongest, so held (no rotation). Crypto momentum vs today's open: BTC -0.54%, ETH -1.27%, SOL -2.59%, XRP -2.04% -- all negative, no breakout, and cash ($0.09356) is far below any tradable minimum regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$114.45 @ $253.60) -> ~$114.54 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
