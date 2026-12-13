@@ -13,8 +13,8 @@
       }
     ],
     "previous_report_value": 114.39,
-    "previous_report_date": "2026-12-13T09:46Z",
-    "last_action": "2026-12-13T09:46Z (4:46am ET Sun 12/13): market CLOSED (weekend, outside hours). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside market hours -- skipped stock scan/trading per rule; held MOD 0.451284 sh (~$114.30 @ $253.269 last non-reg trade, unchanged). Crypto momentum vs prior close: BTC +0.30%, ETH +0.87%, SOL +0.28%, XRP +0.46% -- all modest, no clear breakout, and cash ($0.09356) is far below any tradable minimum regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$114.30) -> ~$114.39 sleeve value."
+    "previous_report_date": "2026-12-13T10:46Z",
+    "last_action": "2026-12-13T10:46Z (5:46am ET Sun 12/13): market CLOSED (weekend, outside hours). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside market hours -- skipped stock scan/trading per rule; held MOD 0.451284 sh (~$114.30 @ $253.269 last non-reg trade, unchanged). Crypto momentum vs prior close: BTC -0.80%, ETH -0.05%, SOL -0.51%, XRP -0.40% -- all modest/negative, no breakout, and cash ($0.09356) is far below any tradable minimum regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$114.30) -> ~$114.39 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
