@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 114.65,
-    "previous_report_date": "2026-12-14T20:46Z",
-    "last_action": "2026-12-14T20:46Z (3:46pm ET Mon 12/14): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran saved 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change(1W,close)>0.08, market cap>2B, avg vol(10d)>500k): 0 matches again -- same scanner-universe quirk noted in prior runs; held MOD remains modestly positive intraday (last $253.84 vs prior close $253.00). No clearly-stronger alternative found -- held MOD. Crypto momentum vs prior-day open: BTC -1.49%, ETH -2.56%, SOL -2.42%, XRP -2.78% -- all negative, no breakout, and cash ($0.09356) is far below any tradable minimum regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$114.55 @ $253.84 last trade) -> ~$114.65 sleeve value."
+    "previous_report_value": 114.31,
+    "previous_report_date": "2026-12-14T22:46Z",
+    "last_action": "2026-12-14T22:46Z (5:46pm ET Mon 12/14): market CLOSED (regular session ended 4:00pm ET) -- skipped stock scanning/trading per routine. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto momentum vs prior-day open: BTC -3.94%, ETH -6.20%, SOL -5.02%, XRP -5.28% -- all negative, no breakout, and cash ($0.09356) is far below any tradable minimum regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$114.22 @ $253.1003 last non-reg trade) -> ~$114.31 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
