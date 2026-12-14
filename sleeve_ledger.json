@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 114.48,
-    "previous_report_date": "2026-12-14T13:46Z",
-    "last_action": "2026-12-14T14:46Z (9:46am ET Mon 12/14): market OPEN (just past 9:30am ET open). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change(1W,close)>0.08, market cap>2B, avg vol(10d)>500k): 0 matches -- likely a scanner-universe quirk (a bare market-cap+asset-type preview also returned only financial-sector names), since held MOD independently checked out: market cap $13.5B and 10d avg volume ~4.85M both clear thresholds, and its 1W move is +77% ($142.59->$253.80), far above the 0.08 bar. No clearly-stronger alternative found -- held MOD. Crypto momentum vs prior-day open: BTC -1.18%, ETH -1.29%, SOL -0.90%, XRP -1.37% -- all negative, no breakout, and cash ($0.09356) is far below any tradable minimum regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$114.54 @ $253.80 last trade) -> ~$114.64 sleeve value."
+    "previous_report_value": 114.68,
+    "previous_report_date": "2026-12-14T16:46Z",
+    "last_action": "2026-12-14T16:46Z (11:46am ET Mon 12/14): market OPEN. Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran saved 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change(1W,close)>0.08, market cap>2B, avg vol(10d)>500k): 0 matches again -- same scanner-universe quirk noted in the prior run; held MOD remains independently well above threshold. No clearly-stronger alternative found -- held MOD. Crypto momentum vs prior-day open: BTC -1.29%, ETH -2.06%, SOL -1.63%, XRP -2.49% -- all negative, no breakout, and cash ($0.09356) is far below any tradable minimum regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$114.59 @ $253.91 last trade) -> ~$114.68 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
