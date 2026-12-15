@@ -4,17 +4,17 @@
   "sleeve_momentum": {
     "label": "Momentum (trend-following)",
     "starting_value": 64.51,
-    "cash": 0.09356,
+    "cash": 0.108492,
     "positions": [
       {
-        "symbol": "MOD",
-        "quantity": 0.451284,
+        "symbol": "MANE",
+        "quantity": 0.795563,
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 114.64,
-    "previous_report_date": "2026-12-15T14:46Z",
-    "last_action": "2026-12-15T14:46Z (9:46am ET Tue 12/15): market in REGULAR HOURS (9:30-16:00 ET). Reconciled -- equity positions matched ledger exactly (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg 1W close>8%, mkt cap>2B, avg vol(10d)>500k): 17 matches, strongest 1W gains ~25% (BRVE, IQMX), all with relative volume <1.0 (below the preferred >1.0). MOD itself is still up ~24% over the trailing week (close ~$204.57 on 12/8 vs last $253.83) on market cap/volume well above thresholds -- still clearly qualifies, and no scan candidate is clearly stronger (within noise of MOD's own gain), so held rather than churn. Crypto momentum vs prior-day open: BTC +0.85%, ETH +0.77%, SOL +0.72%, XRP +1.17% -- all modest, no breakout, and cash ($0.09356) is far below any tradable minimum regardless. No action. Cash $0.09356, position MOD 0.451284 sh (~$114.55 @ $253.83) -> ~$114.64 sleeve value."
+    "previous_report_value": 114.63,
+    "previous_report_date": "2026-12-15T15:48Z",
+    "last_action": "2026-12-15T15:48Z (10:48am ET Tue 12/15): market in REGULAR HOURS (9:30-16:00 ET). Reconciled -- equity positions matched ledger exactly before trading (MOD 0.451284 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Note: prior run's log claimed MOD was still up ~24% over the trailing week, but that was a manual close-to-close miscalculation across a large gap-up on 12/7; the scan engine's own % Change (1W, close) column (same metric used for screening, verified directly via preview_scan on MOD) showed only +0.31% today, well below the >8% momentum threshold -- MOD no longer qualifies. Ran saved 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg 1W close>8%, mkt cap>2B, avg vol(10d)>500k): 17 matches. MANE (Veradermics) was the only one also clearing the preferred relative volume >1.0 (1.42), with 1W change +12.27%, mkt cap $5.43B, avg vol(10d) 530k -- clearly stronger than MOD's now-disqualified 0.31%, so rotated rather than holding a non-qualifying position or sitting in cash. Sold MOD 0.451284 sh @ avg $253.7979 (order 6b21613e, filled) = $114.5349 proceeds; bought MANE with $114.52 notional @ avg $143.9483 (order 6b21614c, filled) = 0.795563 sh. Crypto momentum vs prior-day open: BTC +0.46%, ETH +0.10%, SOL -0.38%, XRP +0.18% -- all modest, no breakout, and cash is below any tradable minimum regardless. Cash $0.108492, position MANE 0.795563 sh (~$114.52 @ $143.95) -> ~$114.63 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
