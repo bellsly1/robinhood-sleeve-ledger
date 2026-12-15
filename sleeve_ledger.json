@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 117.33,
-    "previous_report_date": "2026-12-15T16:47Z",
-    "last_action": "2026-12-15T16:47Z (11:47am ET Tue 12/15): market in REGULAR HOURS (9:30-16:00 ET). Reconciled -- equity positions matched ledger exactly (MANE 0.795563 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran saved 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg 1W close>8%, mkt cap>2B, avg vol(10d)>500k): 20 matches. MANE still clears all criteria (1W change +15.75%, mkt cap $5.43B, avg vol(10d) 530k, relative volume 1.76 -- still the highest relative volume among qualifiers; RLAY had a marginally higher 1W change (16.94% vs 15.75%) but much lower relative volume (1.15)). Not clearly stronger than current holding, so held MANE rather than churn. Crypto momentum vs prior-day open: BTC +0.35%, ETH +0.17%, SOL -0.01%, XRP +0.38% -- all modest, no breakout, and cash is below any tradable minimum regardless. No trade. Cash $0.108492, position MANE 0.795563 sh (~$117.23 @ $147.35) -> ~$117.33 sleeve value."
+    "previous_report_value": 115.90,
+    "previous_report_date": "2026-12-15T17:46Z",
+    "last_action": "2026-12-15T17:46Z (12:46pm ET Tue 12/15): market in REGULAR HOURS (9:30-16:00 ET). Reconciled -- equity positions matched ledger exactly (MANE 0.795563 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran saved 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg 1W close>8%, mkt cap>2B, avg vol(10d)>500k): 22 matches. MANE still clears all criteria (1W change +14.33%, mkt cap $5.43B, avg vol(10d) 530k, relative volume 2.17). RLAY had a higher 1W change (17.82%) but lower relative volume (1.41); KOD had higher relative volume (2.58) but weaker 1W change (8.30%, barely above threshold) and larger cap; BRVE had a much higher 1W change (24.48%) but very low relative volume (0.10, i.e. no real conviction). No single candidate dominated MANE on both momentum and conviction, so not clearly stronger -- held MANE rather than churn. Crypto momentum vs prior-day open: BTC +0.81%, ETH +1.05%, SOL +0.18%, XRP +0.78% -- all modest, no breakout, and cash is below any tradable minimum regardless. No trade. Cash $0.108492, position MANE 0.795563 sh (~$115.79 @ $145.54) -> ~$115.90 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
