@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 118.450175,
-    "previous_report_date": "2026-12-16T20:47Z",
-    "last_action": "2026-12-16T20:47Z (3:47pm ET Wed 12/16): market in REGULAR session. Reconciled -- equity positions matched ledger exactly (XENE 2.213107 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran 'Quality momentum scan' (STOCK, %chg 1W close>8%, mkt cap>$2B, avg vol(10)>500k): 75 matches. XENE remains the standout: 1W +29.39%, today +26.31% (highest raw 1-day move of all 75 bar ALKS's 26.6%), relative volume 6.14 (by far the highest of all 75 matches, double the next-best ALKS at 3.06), mkt cap $4.16B, avg vol(10) 1.18M -- no candidate clearly stronger, so held rather than rotate. Crypto momentum vs prior-day open: BTC -2.58%, ETH -3.98%, SOL -3.57%, XRP -2.35% -- all negative, no breakout; moot anyway since cash is only $0.10. No trade. Cash $0.104035, position XENE 2.213107 sh (~$118.35 @ $53.475) -> ~$118.45 sleeve value."
+    "previous_report_value": 118.615935,
+    "previous_report_date": "2026-12-16T21:46Z",
+    "last_action": "2026-12-16T21:46Z (4:46pm ET Wed 12/16): market in AFTER-HOURS (regular session closed at 4:00pm ET) -- per routine, stock scanning/trading skipped outside regular hours. Reconciled -- equity positions matched ledger exactly (XENE 2.213107 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto momentum vs prior-day open: BTC -2.23%, ETH -4.15%, SOL -3.45%, XRP -2.48% -- all negative, no breakout; moot anyway since cash is only $0.10. No trade. Cash $0.104035, position XENE 2.213107 sh (~$118.51 @ $53.55 last non-reg trade) -> ~$118.62 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
