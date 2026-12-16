@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 63.45,
-    "previous_report_date": "2026-12-15T20:15Z",
-    "last_action": "2026-12-15T20:15Z (3:15pm ET Tue 12/15): market in REGULAR HOURS (9:30-16:00 ET). Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; MANE 0.795563 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran saved 'Oversold quality stocks (RSI<30)' scan (scan_id 8bd0d86d-972b-4601-ac8c-d5956da1d416; STOCK, mkt cap>2B, avg vol(10d)>500k, RSI(14,1d)<30): 156 matches including BAC itself (MSFT 28.98, JPM 25.38, XOM 28.92, CVX 28.62, etc.). BAC RSI(14,1d) from scan: 22.16 -- still deeply oversold, well below the ~55 reversion threshold, reversion NOT complete. Held, no rotation. Ran saved majors-only crypto scan (scan_id 608873d1-eb60-4f77-a345-5ccc4ef22ce5; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- no major coin oversold, crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$63.34 @ $44.435) -> ~$63.45 sleeve value."
+    "previous_report_value": 63.13,
+    "previous_report_date": "2026-12-16T00:15Z",
+    "last_action": "2026-12-16T00:15Z (7:15pm ET Tue 12/15): market in AFTER-HOURS (regular 9:30-16:00 ET session ended) -- skipped stock scanning/trading per routine rules. Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; MANE 0.795563 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran saved majors-only crypto scan (scan_id 608873d1-eb60-4f77-a345-5ccc4ef22ce5; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- no major coin oversold, crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh (~$63.02 @ $44.21 last non-reg trade) -> ~$63.13 sleeve value."
   }
 }
