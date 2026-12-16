@@ -13,8 +13,8 @@
       }
     ],
     "previous_report_value": 116.27,
-    "previous_report_date": "2026-12-16T11:46Z",
-    "last_action": "2026-12-16T11:46Z (6:46am ET Wed 12/16): market in OVERNIGHT session (regular 9:30-16:00 ET not yet open, pre-market starts 7am ET) -- skipped stock scanning/trading per routine rules. Reconciled -- equity positions matched ledger exactly (MANE 0.795563 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held current equity position: MANE 0.795563 sh. Crypto momentum vs prior-day (midnight ET) open: BTC -2.46%, ETH -2.46%, SOL -1.14%, XRP -1.49% -- all negative, no breakout, and cash ($0.108492) is below any tradable minimum regardless. No trade. Cash $0.108492, position MANE 0.795563 sh (~$116.16 @ $146.01 last non-reg trade) -> ~$116.27 sleeve value."
+    "previous_report_date": "2026-12-16T12:46Z",
+    "last_action": "2026-12-16T12:46Z (7:46am ET Wed 12/16): market in PRE-MARKET session (regular 9:30-16:00 ET not yet open) -- skipped stock scanning/trading per routine rules. Reconciled -- equity positions matched ledger exactly (MANE 0.795563 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held current equity position: MANE 0.795563 sh. Crypto momentum vs prior-day (midnight ET) open: BTC -1.78%, ETH -2.44%, SOL -1.23%, XRP -1.69% -- all negative, no breakout, and cash ($0.108492) is below any tradable minimum regardless. No trade. Cash $0.108492, position MANE 0.795563 sh (~$116.16 @ $146.01 last non-reg trade) -> ~$116.27 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
