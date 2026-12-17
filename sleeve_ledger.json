@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 121.43,
-    "previous_report_date": "2026-12-17T16:46Z",
-    "last_action": "2026-12-17T16:46Z (11:46am ET Thu 12/17): market in REGULAR session (9:30am-4:00pm ET). Reconciled -- equity positions matched ledger exactly (XENE 2.213107 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran Quality momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change(1W,close)>8%, mktcap>$2B, avgvol(10d)>500K): 169 matches. XENE still clearly qualifies (1W chg +32.7%, mktcap $5.2B, avgvol 2.1M shares) -- FRVO +48%, IQMX +45%, BRVE +38%, ALMR +37% edge it on raw 1W change but all have low relative volume (<0.55); of the few names with relvol>1.0 (MRNA relvol 3.4, CIFR relvol 1.4) neither beats XENE's 1W change (+18.2%, +15.6% resp.) -- nothing clearly stronger, held per anti-churn guidance. Crypto vs prior close: BTC +1.40%, ETH +5.31%, SOL +3.47%, XRP +3.52% -- all positive but moot, cash $0.104035 is below any order minimum. No trade. Cash $0.104035, position XENE 2.213107 sh (~$121.32 @ $54.82 last) -> ~$121.43 sleeve value."
+    "previous_report_value": 123.48,
+    "previous_report_date": "2026-12-17T17:47Z",
+    "last_action": "2026-12-17T17:47Z (12:47pm ET Thu 12/17): market in REGULAR session (9:30am-4:00pm ET). Reconciled -- equity positions matched ledger exactly (XENE 2.213107 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran Quality momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change(1W,close)>8%, mktcap>$2B, avgvol(10d)>500K): 174 matches. XENE still clearly qualifies (1W chg +34.9%, mktcap $5.2B, avgvol 2.1M shares) -- FRVO +47%, IQMX +45%, BRVE +39%, ALMR +38% edge it on raw 1W change but all have low relative volume (<0.61); of the names with relvol>1.0 (MRNA relvol 3.8, CIFR relvol 1.5, TEM relvol 1.2) none beats XENE's 1W change (max +20.1% AGLT) -- nothing clearly stronger, held per anti-churn guidance. Crypto vs prior close: BTC +2.83%, ETH +6.94%, SOL +5.09%, XRP +4.84% -- all positive but moot, cash $0.104035 is below any order minimum. No trade. Cash $0.104035, position XENE 2.213107 sh (~$123.38 @ $55.75 last) -> ~$123.48 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
