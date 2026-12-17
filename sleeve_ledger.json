@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 65.89,
-    "previous_report_date": "2026-12-17T22:15Z",
-    "last_action": "2026-12-17T22:15Z (5:15pm ET Thu 12/17): market in AFTER-HOURS (regular session 9:30am-4:00pm ET closed; crypto always open). Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; XENE 2.213107 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Outside regular hours -- skipped stock scanning/trading per mandate (BAC held unchanged, confirmed RSI(14,1d) 27.59, still oversold, reversion not yet realized). Re-ran saved majors-only crypto scan (scan_id 608873d1-eb60-4f77-a345-5ccc4ef22ce5; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- crypto signal inactive. No trade (patient/low-turnover; no signal change). Cash $0.107132, position BAC 1.425488 sh (~$65.78 @ $46.15 last) -> ~$65.89 sleeve value."
+    "previous_report_value": 65.75,
+    "previous_report_date": "2026-12-17T23:15Z",
+    "last_action": "2026-12-17T23:15Z (6:15pm ET Thu 12/17): market in AFTER-HOURS (regular session 9:30am-4:00pm ET closed; after-hours runs 4:00-8:00pm ET; crypto always open). Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; XENE 2.213107 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Outside regular hours -- skipped stock scanning/trading per mandate (BAC held unchanged, confirmed RSI(14,1d) 27.59, still oversold, reversion not yet realized -- unchanged from prior check, no new daily bar since close). Re-ran saved majors-only crypto scan (scan_id 608873d1-eb60-4f77-a345-5ccc4ef22ce5; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- crypto signal inactive. No trade (patient/low-turnover; no signal change). Cash $0.107132, position BAC 1.425488 sh (~$65.64 @ $46.05 after-hours last) -> ~$65.75 sleeve value."
   }
 }
