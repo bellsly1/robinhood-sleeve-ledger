@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 117.420837,
-    "previous_report_date": "2026-12-16T23:46Z",
-    "last_action": "2026-12-16T23:46Z (6:46pm ET Wed 12/16): market in AFTER-HOURS (regular session closed at 4:00pm ET) -- per routine, stock scanning/trading skipped outside regular hours. Reconciled -- equity positions matched ledger exactly (XENE 2.213107 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto momentum vs prior-day open: BTC -2.34%, ETH -3.83%, SOL -3.25%, XRP -1.90% -- all negative, no breakout; moot anyway since cash is only $0.10. No trade. Cash $0.104035, position XENE 2.213107 sh (~$117.32 @ $53.01 last non-reg trade) -> ~$117.42 sleeve value."
+    "previous_report_value": 118.616,
+    "previous_report_date": "2026-12-17T00:46Z",
+    "last_action": "2026-12-17T00:46Z (7:46pm ET Wed 12/16): market in AFTER-HOURS (regular session closed at 4:00pm ET) -- per routine, stock scanning/trading skipped outside regular hours. Reconciled -- equity positions matched ledger exactly (XENE 2.213107 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto momentum vs prior-day open: BTC -1.19%, ETH -2.57%, SOL -2.69%, XRP -1.59% -- all negative, no breakout; moot anyway since cash is only $0.10. No trade. Cash $0.104035, position XENE 2.213107 sh (~$118.51 @ $53.55 last non-reg trade) -> ~$118.62 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
