@@ -4,17 +4,17 @@
   "sleeve_momentum": {
     "label": "Momentum (trend-following)",
     "starting_value": 64.51,
-    "cash": 0.104035,
+    "cash": 0.107956,
     "positions": [
       {
-        "symbol": "XENE",
-        "quantity": 2.213107,
+        "symbol": "FRVO",
+        "quantity": 6.652264,
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 124.22,
-    "previous_report_date": "2026-12-18T14:46Z",
-    "last_action": "2026-12-18T14:46Z (9:46am ET Fri 12/18): market in REGULAR session (9:30am-4:00pm ET), opened ~16 min ago. Reconciled -- equity positions matched ledger exactly (XENE 2.213107 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran momentum scan 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change(1W,close)>0.08, mkt cap>2B, avg vol(10d)>500k): 215 matches. XENE still qualifies strongly (1W change +36.1%, mkt cap $5.52B, avg vol 2.42M). Top candidates (FRVO +48.3%, ALMR +40.8%, BRVE +37.9%, IQMX +36.9%) edge XENE but all relative-volume readings are near-zero market-wide (normal this early post-open, so the preferred rel-vol>1.0 signal is unusable right now) and the 1W-change gaps are modest/noisy, not a clear edge -- held XENE per anti-churn mandate. Crypto vs prior-close: BTC +1.46%, ETH +3.56%, SOL +1.14%, XRP +0.66% -- no actionable signal, and cash $0.104035 is far below any crypto order minimum regardless. No trade. Cash $0.104035, position XENE 2.213107 sh (~$124.11 @ $56.08 last) -> ~$124.22 sleeve value."
+    "previous_report_value": 120.82,
+    "previous_report_date": "2026-12-18T15:47Z",
+    "last_action": "2026-12-18T15:47Z (10:47am ET Fri 12/18): market in REGULAR session (9:30am-4:00pm ET), open ~77 min. Reconciled -- equity positions matched ledger exactly (XENE 2.213107 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran momentum scan 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08): 220 matches. XENE still technically qualified (1W change +32.0%, mkt cap $5.52B, avg vol 2.42M) but was down -2.9% intraday (momentum fading), while FRVO showed clearly stronger momentum (1W change +50.7% vs XENE's +32.0%, a ~19pp/58% relative gap -- wider than prior near-ties judged too marginal to act on), flat/slightly up intraday (+0.6%), similar market cap ($5.33B) and higher liquidity (avg vol 10.4M vs 2.42M). Relative volume remained near-zero market-wide for both (unusable signal, as in prior runs). Judged this a clear-enough edge to act -- sold XENE 2.213107 sh @ avg $54.545 (proceeds $120.71, order 6b255589-7e30-4e85-9ca5-a311f952d0b3, filled), bought FRVO $120.71 notional @ avg $18.1457 = 6.652264 sh (order 6b25559d-928c-4a10-85f3-1bc7be1b4071, filled), zero fees both legs. Crypto vs prior-close: BTC +0.78%, ETH +3.48%, SOL +0.66%, XRP -0.33% -- no actionable signal, cash negligible regardless. Cash $0.107956, position FRVO 6.652264 sh (~$120.71 @ $18.1457) -> ~$120.82 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
