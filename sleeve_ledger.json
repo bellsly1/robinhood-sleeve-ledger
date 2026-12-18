@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 118.02,
-    "previous_report_date": "2026-12-18T20:46Z",
-    "last_action": "2026-12-18T20:46Z (3:46pm ET Fri 12/18): market in REGULAR session (9:30am-4:00pm ET), ~14 min to close. Reconciled -- equity positions matched ledger exactly (FRVO 6.652264 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran momentum scan 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08): 226 matches. FRVO (held) ranks #2 overall by 1W change (+46.85%, essentially flat vs +47.5% last check, now $17.725), market cap $5.33B, avg vol 10.4M -- comfortably clears all screen thresholds. IQMX again ranked #1 (+61.9%) but thinner liquidity (avg vol 1.22M, relvol 3.74 -- a spike) and market cap just above the $2B floor ($2.67B) vs FRVO's $5.33B cap and 10.4M avg vol; looks like a noisy, thin-float swing rather than a stable trend. Per the anti-churn/low-turnover mandate, held FRVO rather than chasing it. No other candidate close (next: CBRS +35.7%, CRWV +34.9%, JBL +34.6%). Held FRVO, no trade. Crypto vs prior-close (informational only, no cash to act): BTC +2.06%, ETH +4.81%, SOL +3.20%, XRP +0.93%. Cash $0.107956, position FRVO 6.652264 sh (~$117.91 @ $17.725) -> ~$118.02 sleeve value."
+    "previous_report_value": 116.66,
+    "previous_report_date": "2026-12-18T21:46Z",
+    "last_action": "2026-12-18T21:46Z (4:46pm ET Fri 12/18): market CLOSED for regular session (9:30am-4:00pm ET ended ~46 min ago; now in after-hours 4-8pm ET) -- per mandate, skipped stock scanning/trading and just noted current equity holdings. Reconciled -- equity positions matched ledger exactly (FRVO 6.652264 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. FRVO last non-reg trade $17.52 (down from $17.725 at prior check, -1.16%), still the held position; no rescan possible outside regular hours so held by default. Crypto vs prior UTC-midnight open (informational only, cash too small to act -- $0.107956 well under any pair's order minimum): BTC +2.50%, ETH +5.47%, SOL +3.60%, XRP +0.86%. No trade. Cash $0.107956, position FRVO 6.652264 sh (~$116.55 @ $17.52) -> ~$116.66 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
