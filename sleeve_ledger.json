@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 65.89,
-    "previous_report_date": "2026-12-18T11:15Z",
-    "last_action": "2026-12-18T11:15Z (6:15am ET Fri 12/18): market in OVERNIGHT session (regular 9:30am-4:00pm ET and after-hours 4:00-8:00pm ET both closed; overnight runs 8:00pm-7:00am ET). Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; XENE 2.213107 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Outside regular hours -- skipped stock scanning/trading per mandate (BAC held unchanged, RSI(14,1d) now 40.12, roughly flat vs 40.53 last check, still well below the ~55 take-profit threshold -- reversion not yet realized). Re-ran saved majors-only crypto scan (scan_id 608873d1-eb60-4f77-a345-5ccc4ef22ce5; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- crypto signal inactive. No trade (patient/low-turnover; no signal change). Cash $0.107132, position BAC 1.425488 sh (~$65.79 @ $46.15 last) -> ~$65.89 sleeve value."
+    "previous_report_value": 65.86,
+    "previous_report_date": "2026-12-18T13:15Z",
+    "last_action": "2026-12-18T13:15Z (8:15am ET Fri 12/18): market in PRE-MARKET session (pre-market 7:00-9:30am ET; regular 9:30am-4:00pm ET not yet open). Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; XENE 2.213107 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Outside regular hours -- skipped stock scanning/trading per mandate (BAC held unchanged, RSI(14,1d) now 40.12, flat vs prior check, still well below the ~55 take-profit threshold -- reversion not yet realized). Re-ran saved majors-only crypto scan (scan_id 608873d1-eb60-4f77-a345-5ccc4ef22ce5; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- crypto signal inactive. No trade (patient/low-turnover; no signal change). Cash $0.107132, position BAC 1.425488 sh (~$65.76 @ $46.13 pre-market last) -> ~$65.86 sleeve value."
   }
 }
