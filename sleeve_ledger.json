@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 116.66,
-    "previous_report_date": "2026-12-18T21:46Z",
-    "last_action": "2026-12-18T21:46Z (4:46pm ET Fri 12/18): market CLOSED for regular session (9:30am-4:00pm ET ended ~46 min ago; now in after-hours 4-8pm ET) -- per mandate, skipped stock scanning/trading and just noted current equity holdings. Reconciled -- equity positions matched ledger exactly (FRVO 6.652264 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. FRVO last non-reg trade $17.52 (down from $17.725 at prior check, -1.16%), still the held position; no rescan possible outside regular hours so held by default. Crypto vs prior UTC-midnight open (informational only, cash too small to act -- $0.107956 well under any pair's order minimum): BTC +2.50%, ETH +5.47%, SOL +3.60%, XRP +0.86%. No trade. Cash $0.107956, position FRVO 6.652264 sh (~$116.55 @ $17.52) -> ~$116.66 sleeve value."
+    "previous_report_value": 115.86,
+    "previous_report_date": "2026-12-18T22:44Z",
+    "last_action": "2026-12-18T22:44Z (5:44pm ET Fri 12/18): market CLOSED for regular session (9:30am-4:00pm ET ended ~1h44m ago; now in after-hours 4-8pm ET) -- per mandate, skipped stock scanning/trading and just noted current equity holdings. Reconciled -- equity positions matched ledger exactly (FRVO 6.652264 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. FRVO last non-reg trade $17.40 (down from $17.52 at prior check, -0.68%), still the held position; no rescan possible outside regular hours so held by default. Crypto vs prior ET-midnight open (informational only, cash too small to act -- $0.107956 well under any pair's order minimum): BTC +2.89%, ETH +7.01%, SOL +4.38%, XRP +1.41%. No trade. Cash $0.107956, position FRVO 6.652264 sh (~$115.75 @ $17.40) -> ~$115.86 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
