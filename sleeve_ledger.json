@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 124.41,
-    "previous_report_date": "2026-12-17T23:48Z",
-    "last_action": "2026-12-17T23:48Z (6:48pm ET Thu 12/17): market in AFTER-HOURS (regular session 9:30am-4:00pm ET closed; after-hours runs 4:00-8:00pm ET). Reconciled -- equity positions matched ledger exactly (XENE 2.213107 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside regular hours -- skipped stock scanning/trading per mandate (equity market orders would be rejected); XENE held unchanged, still the stronger momentum name vs prior scan. Crypto vs prior close (midnight ET): BTC -0.65%, ETH +2.72%, SOL +0.83%, XRP +2.39% -- mixed/modest and moot regardless, cash $0.104035 is far below any crypto order minimum. No trade. Cash $0.104035, position XENE 2.213107 sh (~$124.31 @ $56.17 after-hours last) -> ~$124.41 sleeve value."
+    "previous_report_value": 124.39,
+    "previous_report_date": "2026-12-18T03:46Z",
+    "last_action": "2026-12-18T03:46Z (10:46pm ET Thu 12/17): market in OVERNIGHT session (regular 9:30am-4:00pm ET and after-hours 4:00-8:00pm ET both closed; overnight runs 8:00pm-7:00am ET). Reconciled -- equity positions matched ledger exactly (XENE 2.213107 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside regular hours -- skipped stock scanning/trading per mandate (equity market orders would be rejected); XENE held unchanged, still the stronger momentum name vs prior scan. Crypto vs prior-close (midnight ET): BTC -0.74%, ETH +2.15%, SOL +0.02%, XRP +3.12% -- XRP/ETH modestly positive but cash $0.104035 is far below any crypto order minimum regardless. No trade. Cash $0.104035, position XENE 2.213107 sh (~$124.29 @ $56.16 last) -> ~$124.39 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
