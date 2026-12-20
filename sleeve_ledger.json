@@ -28,7 +28,7 @@
       }
     ],
     "previous_report_value": 66.79,
-    "previous_report_date": "2026-12-20T07:15Z",
-    "last_action": "2026-12-20T07:15Z (2:15am ET Sun 12/20): market CLOSED (weekend; regular session 9:30am-4:00pm ET Mon-Fri does not apply) -- per mandate, skipped stock scanning/trading, and since outside market hours also skipped the reversion-check on the held BAC position (held by default, no rescan possible). Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; FRVO 6.652264 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Re-ran saved majors-only crypto scan (scan_id 9a029e21-6231-45d2-9b2c-91d25c60ffdc; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- crypto signal inactive, no major coin oversold. No trade. Cash $0.107132, position BAC 1.425488 sh (~$66.68 @ last non-reg trade $46.7799) -> ~$66.79 sleeve value."
+    "previous_report_date": "2026-12-20T12:15Z",
+    "last_action": "2026-12-20T12:15Z (7:15am ET Sun 12/20): market CLOSED (weekend; regular session 9:30am-4:00pm ET Mon-Fri does not apply) -- per mandate, skipped stock scanning/trading, and since outside market hours also skipped the reversion-check on the held BAC position (held by default, no rescan possible). Reconciled -- equity positions matched ledger exactly (BAC 1.425488 sh; FRVO 6.652264 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Re-ran saved majors-only crypto scan (scan_id 9a029e21-6231-45d2-9b2c-91d25c60ffdc; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- crypto signal inactive, no major coin oversold. No trade. Cash $0.107132, position BAC 1.425488 sh (~$66.68 @ last non-reg trade $46.7799) -> ~$66.79 sleeve value."
   }
 }
