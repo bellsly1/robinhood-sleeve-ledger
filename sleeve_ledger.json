@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 112.56,
-    "previous_report_date": "2026-12-21T19:46Z",
-    "last_action": "2026-12-21T19:46Z (2:46pm ET Mon 12/21): REGULAR session (9:30am-4:00pm ET). Reconciled -- equity positions matched ledger exactly (ASTS 3.406403 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change 1W close >8%, market cap >$2B, avg vol(10d) >500k): 11 qualifiers. Held ASTS remains the clear leader -- +17.3% 1W, $8.08B cap, relative volume 2.41 (highest of all qualifiers, vs next-best U +8.5%/rel-vol 1.03) -- still qualifies and no stronger candidate, so HELD, no rotation. Crypto (mark vs prior-close open, informational -- cash too small to act regardless): BTC -1.80%, ETH -2.02%, SOL -3.19%, XRP -2.41%, all negative, no signal. No trade. Cash $0.118903, position ASTS 3.406403 sh (~$112.45 @ last $33.01) -> ~$112.56 sleeve value."
+    "previous_report_value": 110.47,
+    "previous_report_date": "2026-12-21T20:46Z",
+    "last_action": "2026-12-21T20:46Z (3:46pm ET Mon 12/21): REGULAR session (9:30am-4:00pm ET). Reconciled -- equity positions matched ledger exactly (ASTS 3.406403 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change 1W close >8%, market cap >$2B, avg vol(10d) >500k): 14 qualifiers. Held ASTS remains the clear leader -- +15.2% 1W, $8.08B cap, relative volume 2.62 (highest of all qualifiers; next-best by %change was AGLT +17.9% but rel-vol only 0.55, and ONDS +10.8%/rel-vol 1.06) -- still qualifies and no stronger candidate on combined strength+volume, so HELD, no rotation. Crypto (mark vs prior-close open, informational -- cash too small to act regardless): BTC -2.23%, ETH -2.91%, SOL -3.93%, XRP -2.85%, all negative, no signal. No trade. Cash $0.118903, position ASTS 3.406403 sh (~$110.35 @ last $32.395) -> ~$110.47 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
