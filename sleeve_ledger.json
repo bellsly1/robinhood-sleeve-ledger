@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 118.52,
-    "previous_report_date": "2026-12-21T10:46Z",
-    "last_action": "2026-12-21T10:46Z (5:46am ET Mon 12/21): market in OVERNIGHT session (8pm-7am ET; regular session 9:30am-4:00pm ET Mon-Fri not yet open) -- per mandate, skipped stock scanning/trading and just noted current equity holdings. Reconciled -- equity positions matched ledger exactly (FRVO 6.652264 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. FRVO last non-reg trade $17.80 (more recent than last regular-session trade $17.58 on 12/18), still the held position; no rescan possible outside regular hours so held by default. Crypto vs prior-close open (informational only, cash too small to act -- $0.107956 well under any pair's order minimum): BTC -1.01%, ETH -1.03%, SOL -2.16%, XRP -1.13% -- all negative/no momentum signal, and not actionable with this cash regardless. No trade. Cash $0.107956, position FRVO 6.652264 sh (~$118.41 @ $17.80) -> ~$118.52 sleeve value."
+    "previous_report_value": 117.65,
+    "previous_report_date": "2026-12-21T11:46Z",
+    "last_action": "2026-12-21T11:46Z (6:46am ET Mon 12/21): market in OVERNIGHT session (8pm-7am ET; regular session 9:30am-4:00pm ET Mon-Fri not yet open) -- per mandate, skipped stock scanning/trading and just noted current equity holdings. Reconciled -- equity positions matched ledger exactly (FRVO 6.652264 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. FRVO last non-reg trade $17.67 (more recent than last regular-session trade $17.58 on 12/18), still the held position; no rescan possible outside regular hours so held by default. Crypto vs prior-close open (informational only, cash too small to act -- $0.107956 well under any pair's order minimum): BTC -1.16%, ETH -1.01%, SOL -2.26%, XRP -1.21% -- all negative/no momentum signal, and not actionable with this cash regardless. No trade. Cash $0.107956, position FRVO 6.652264 sh (~$117.55 @ $17.67) -> ~$117.65 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
