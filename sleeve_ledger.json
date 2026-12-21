@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 110.45,
-    "previous_report_date": "2026-12-21T17:46Z",
-    "last_action": "2026-12-21T17:46Z (12:46pm ET Mon 12/21): REGULAR session (9:30am-4:00pm ET). Reconciled -- equity positions matched ledger exactly (ASTS 3.406403 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change 1W close >8%, market cap >$2B, avg vol(10d) >500k): 11 qualifiers. Held ASTS is itself still in the results and remains the clear leader among qualifiers -- +15.2% 1W, $8.08B cap, relative volume 2.00 (only qualifier >1.0, vs next-best RBLX +10.5%/rel-vol 0.86) -- still qualifies and no stronger candidate, so HELD, no rotation. Crypto (mark vs prior-close open, informational -- cash too small to act regardless): BTC -1.45%, ETH -1.78%, SOL -3.21%, XRP -2.20%, all negative, no signal. No trade. Cash $0.118903, position ASTS 3.406403 sh (~$110.33 @ last $32.39) -> ~$110.45 sleeve value (down from $118.22 on ASTS price decline from $34.67 entry)."
+    "previous_report_value": 112.58,
+    "previous_report_date": "2026-12-21T18:46Z",
+    "last_action": "2026-12-21T18:46Z (1:46pm ET Mon 12/21): REGULAR session (9:30am-4:00pm ET). Reconciled -- equity positions matched ledger exactly (ASTS 3.406403 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran saved momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Change 1W close >8%, market cap >$2B, avg vol(10d) >500k): 10 qualifiers. Held ASTS remains the clear leader -- +17.4% 1W, $8.08B cap, relative volume 2.27 (only qualifier >1.0, vs next-best RBLX +9.7%/rel-vol 1.02) -- still qualifies and no stronger candidate, so HELD, no rotation. Crypto (mark vs prior-close open, informational -- cash too small to act regardless): BTC -1.91%, ETH -2.03%, SOL -3.27%, XRP -2.35%, all negative, no signal. No trade. Cash $0.118903, position ASTS 3.406403 sh (~$112.46 @ last $33.015) -> ~$112.58 sleeve value (up from $110.45 on ASTS price rebound from $32.39)."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
