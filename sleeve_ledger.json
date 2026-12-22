@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 103.27,
-    "previous_report_date": "2026-12-22T19:46Z",
-    "last_action": "2026-12-22T19:46Z (2:46pm ET Tue 12/22): REGULAR HOURS -- reconciled first: equity positions matched ledger exactly (AGLT 6.451211 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08): 8 candidates. AGLT still clearly qualified (1W +18.46%, mkt cap $3.08B, avg vol(10d) 6.0M, roughly flat intraday -1.18%). Top candidate MP Materials was only marginally higher (1W +19.25% vs AGLT's +18.46%, a ~0.8pp gap) and up a sharp +16.86% intraday on 3.7x relative volume -- a likely one-day spike, not a clearly stronger sustained trend -- so held AGLT rather than churn on a marginal/noisy difference. Crypto checked (mark vs prior-close open, informational): BTC -0.66%, ETH -0.92%, SOL -0.57%, XRP -1.73%, all negative, no signal, no crypto trade. No trade this run. Cash $0.112002, position AGLT 6.451211 sh (~$103.15 @ last $15.99) -> ~$103.27 sleeve value."
+    "previous_report_value": 103.01,
+    "previous_report_date": "2026-12-22T20:46Z",
+    "last_action": "2026-12-22T20:46Z (3:46pm ET Tue 12/22): REGULAR HOURS (14 min to close) -- reconciled first: equity positions matched ledger exactly (AGLT 6.451211 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08): 8 candidates. AGLT still clearly qualified and ranked highest on the primary 1W signal (1W +18.24%, mkt cap $3.08B, avg vol(10d) 6.0M, intraday -1.36%). Top intraday mover MP Materials had a lower 1W change (+15.85% vs AGLT's +18.24%) despite a sharp +13.52% intraday pop on 4.2x relative volume -- a likely one-day spike, not a stronger sustained trend -- so held AGLT. Crypto checked (mark vs prior-close open, informational): BTC +2.37%, ETH +1.62%, SOL +2.87%, XRP +1.40%, all positive but cash is negligible ($0.112002) with no clearly dominant signal strong enough to justify selling the still-qualifying AGLT position to rotate into crypto. No trade this run. Cash $0.112002, position AGLT 6.451211 sh (~$102.90 @ last $15.95) -> ~$103.01 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
