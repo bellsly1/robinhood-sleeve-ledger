@@ -4,17 +4,17 @@
   "sleeve_momentum": {
     "label": "Momentum (trend-following)",
     "starting_value": 64.51,
-    "cash": 0.118903,
+    "cash": 0.112002,
     "positions": [
       {
-        "symbol": "ASTS",
-        "quantity": 3.406403,
+        "symbol": "AGLT",
+        "quantity": 6.451211,
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 109.68,
-    "previous_report_date": "2026-12-22T13:46Z",
-    "last_action": "2026-12-22T13:46Z (8:46am ET Tue 12/22): PRE-MARKET (7:00-9:30am ET) -- outside regular session, so no stock scanning/trading this run per routine. Reconciled -- equity positions matched ledger exactly (ASTS 3.406403 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held ASTS (no scan run pre-market; no rotation signal available). Crypto (mark vs prior-close open, informational -- cash too small to act regardless): BTC -1.00%, ETH -1.78%, SOL -1.07%, XRP -2.03%, all negative, no signal. No trade. Cash $0.118903, position ASTS 3.406403 sh (~$109.56 @ last non-reg trade $32.1642) -> ~$109.68 sleeve value."
+    "previous_report_value": 103.91,
+    "previous_report_date": "2026-12-22T14:48Z",
+    "last_action": "2026-12-22T14:48Z (9:48am ET Tue 12/22): REGULAR HOURS -- ran 'Quality momentum scan' (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08; STOCK, %Chg 1W close >8%, mkt cap >$2B, avg vol(10d) >500k). Reconciled first -- equity positions matched ledger exactly (ASTS 3.406403 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. ASTS still technically qualified (1W +8.46%) but was down -7.1% intraday and its 1W momentum was now far weaker than AGLT (Agility Robotics): +19.14% 1W (>2x ASTS), roughly flat intraday, mkt cap $3.08B, avg vol(10d) 6.0M -- clearly stronger, not marginal, so rotated. Sold ASTS 3.406403 sh @ avg $30.47 (proceeds ~$103.79); bought AGLT $103.80 notional @ avg $16.09 (6.451211 sh). Crypto checked (mark vs prior-close open, informational): BTC -0.48%, ETH -1.16%, SOL -0.52%, XRP -1.60%, all negative, no signal, no crypto trade. New cash $0.112002, position AGLT 6.451211 sh (~$103.80 @ fill) -> ~$103.91 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
