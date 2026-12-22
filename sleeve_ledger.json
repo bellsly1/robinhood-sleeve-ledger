@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 111.34,
-    "previous_report_date": "2026-12-22T03:46Z",
-    "last_action": "2026-12-22T03:46Z (10:46pm ET Mon 12/21): OVERNIGHT (8:00pm-7:00am ET) -- outside regular session, so no stock scanning this run per routine. Reconciled -- equity positions matched ledger exactly (ASTS 3.406403 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held ASTS (no new scan run overnight; no rotation signal available). Crypto (mark vs prior-close open, informational -- cash too small to act regardless): BTC +0.03%, ETH -0.36%, SOL -2.22%, XRP -1.70%, flat/negative, no signal. No trade. Cash $0.118903, position ASTS 3.406403 sh (~$111.22 @ last non-reg trade $32.68) -> ~$111.34 sleeve value."
+    "previous_report_value": 109.10,
+    "previous_report_date": "2026-12-22T06:46Z",
+    "last_action": "2026-12-22T06:46Z (1:46am ET Tue 12/22): OVERNIGHT (8:00pm-7:00am ET) -- outside regular session, so no stock scanning this run per routine. Reconciled -- equity positions matched ledger exactly (ASTS 3.406403 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held ASTS (no scan run overnight; no rotation signal available). Crypto (mark vs prior-close open, informational -- cash too small to act regardless): BTC -1.93%, ETH -2.64%, SOL -1.96%, XRP -2.15%, all negative, no signal. No trade. Cash $0.118903, position ASTS 3.406403 sh (~$108.98 @ last non-reg trade $31.99) -> ~$109.10 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
