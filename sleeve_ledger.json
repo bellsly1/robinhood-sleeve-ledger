@@ -14,7 +14,7 @@
     ],
     "previous_report_value": 99.61,
     "previous_report_date": "2026-12-23T15:47Z",
-    "last_action": "2026-12-23T16:46Z (11:46am ET Wed 12/23): REGULAR SESSION (9:30am-4:00pm ET), market open ~2h16m -- reconciled first: equity positions matched ledger exactly (MP 2.280540 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran momentum scan (STOCK, %Chg 1W close>0.08, mkt cap>2B, avg vol 10d>500k): 10 matches. MP continued to strengthen (23.8% -> 27.7% 1W, +9.8% today) and remained the clear leader -- nearest rival ALM only 22.0% 1W (+15.4% today), AGLT decayed further to 13.5% 1W -- so held, no rotation (no clearly stronger candidate). Crypto checked (mark vs midnight-open, informational): BTC -0.97%, ETH -1.31%, SOL +0.06%, XRP -0.36% -- no signal. No trade. Cash $0.106489, position MP 2.280540 sh @ $44.775 = $102.1112 -> ~$102.22 sleeve value."
+    "last_action": "2026-12-23T17:47Z (12:47pm ET Wed 12/23): REGULAR SESSION (9:30am-4:00pm ET), market open ~3h17m -- reconciled first: equity positions matched ledger exactly (MP 2.280540 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran momentum scan (STOCK, %Chg 1W close>0.08, mkt cap>2B, avg vol 10d>500k): 10 matches. MP continued to strengthen (27.7% -> 28.3% 1W, +10.3% today) and remained the clear leader -- nearest rival ALM only 22.0% 1W (+15.4% today, relvol 1.23), SA 12.8% 1W -- so held, no rotation (no clearly stronger candidate). Crypto checked (mark vs midnight-open, informational): BTC -0.49%, ETH -0.58%, SOL +0.66%, XRP +0.06% -- no signal. No trade. Cash $0.106489, position MP 2.280540 sh @ $45.04 = $102.7435 -> ~$102.85 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
