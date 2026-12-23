@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 102.12,
-    "previous_report_date": "2026-12-22T23:46Z",
-    "last_action": "2026-12-22T23:46Z (6:46pm ET Tue 12/22): AFTER-HOURS (regular session closed at 4:00pm ET) -- reconciled first: equity positions matched ledger exactly (AGLT 6.451211 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside regular hours so skipped stock scanning/trading per routine (equity market orders would be rejected); just noted current AGLT holding. Crypto checked (mark vs prior-close/midnight open, informational): BTC +5.27%, ETH +3.92%, SOL +4.77%, XRP +3.36%, all positive but cash is negligible ($0.112002) -- far below any realistic crypto order minimum, so no rotation possible regardless of signal strength. Held AGLT, no trade this run. Cash $0.112002, position AGLT 6.451211 sh (~$102.01 @ last non-reg trade $15.8099) -> ~$102.12 sleeve value."
+    "previous_report_value": 102.56,
+    "previous_report_date": "2026-12-23T01:46Z",
+    "last_action": "2026-12-23T01:46Z (8:46pm ET Tue 12/22): OVERNIGHT SESSION (regular hours 9:30am-4:00pm ET; after-hours ended 8:00pm ET) -- reconciled first: equity positions matched ledger exactly (AGLT 6.451211 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside regular hours so skipped stock scanning/trading per routine (equity market orders would be rejected); just noted current AGLT holding. Crypto checked (mark vs prior-close/midnight-open, informational): BTC +3.52%, ETH +1.98%, SOL +1.85%, XRP +1.65%, all positive but cash is negligible ($0.112002) -- far below any realistic crypto order minimum, so no rotation possible regardless of signal strength. Held AGLT, no trade this run. Cash $0.112002, position AGLT 6.451211 sh (~$102.45 @ last non-reg trade $15.88) -> ~$102.56 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
