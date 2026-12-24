@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 85.88,
-    "previous_report_date": "2026-12-24T11:46Z",
-    "last_action": "2026-12-24T11:46Z (6:46am ET Thu 12/24): OVERNIGHT SESSION (regular session ended 4:00pm ET 12/23, after-hours ended 8:00pm ET, pre-market opens 7:00am ET) -- reconciled first: equity positions matched ledger exactly (MP 2.280540 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside regular hours, skipped stock scanning/trading per routine rules (equity market orders would be rejected). MP: last regular-session trade $40.08 (prev close $40.08), latest non-reg trade $37.61 as of 11:46am UTC/6:46am ET -- held position, no rotation possible/evaluated overnight. Checked crypto momentum (mark vs midnight-open, informational): BTC +2.29%, ETH +1.85%, SOL +2.06%, XRP +0.52% -- no signal strong enough to act on given no held crypto position, and cash negligible ($0.106489) regardless, far below any crypto minimum order size. No trade. Cash $0.106489, position MP 2.280540 sh @ $37.61 (overnight) = $85.77 -> ~$85.88 sleeve value."
+    "previous_report_value": 86.31,
+    "previous_report_date": "2026-12-24T12:46Z",
+    "last_action": "2026-12-24T12:46Z (7:46am ET Thu 12/24): PRE-MARKET SESSION (regular hours open 9:30am ET) -- reconciled first: equity positions matched ledger exactly (MP 2.280540 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside regular hours, skipped stock scanning/trading per routine rules (equity market orders would be rejected). MP: prior regular close $40.08, pre-market last trade $37.80 (bid/ask $37.80/$38.00) as of 7:46am ET -- held position, no rotation possible/evaluated pre-market. Checked crypto momentum (mark vs midnight-open, informational): BTC +2.70%, ETH +2.25%, SOL +2.28%, XRP +0.75% -- no signal actionable: no crypto position held and cash negligible ($0.106489) regardless, far below any crypto minimum order size. No trade. Cash $0.106489, position MP 2.280540 sh @ $37.80 (pre-market) = $86.20 -> ~$86.31 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
