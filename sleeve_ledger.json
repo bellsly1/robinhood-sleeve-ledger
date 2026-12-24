@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 84.67,
-    "previous_report_date": "2026-12-24T17:46Z",
-    "last_action": "2026-12-24T17:46Z (12:46pm ET Thu 12/24): REGULAR SESSION, Christmas Eve half-day (closes 1:00pm ET) -- market still open, ~14min to close. Reconciled first: equity positions matched ledger exactly (SHOP 0.468989 sh; BAC 1.425488 sh sleeve_quant untouched), zero crypto positions, no discrepancy. Re-ran saved momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08) -- 31 matches; SHOP still qualifies (mktcap $229.6B, %Chg 1W +8.82%, avgVol10d 26.8M, last $180.32) and remains the clear top-cap candidate by a wide margin (next largest RBRK $29.5B). MSTR showed stronger %Chg1W (+11.5%) but at 1/9th the market cap and far higher volatility -- not clearly stronger net of risk, so no rotation (avoiding churn) -- HELD, no trade. Crypto check (mark vs today's-open, informational): BTC +5.52%, ETH +3.19%, SOL +3.61%, XRP +4.14% -- no action, no crypto position/budget held (cash $0.10). Cash $0.104793, position SHOP 0.468989 sh @ $180.32 = $84.57 -> ~$84.67 sleeve value."
+    "previous_report_value": 84.29,
+    "previous_report_date": "2026-12-24T19:46Z",
+    "last_action": "2026-12-24T19:46Z (2:46pm ET Thu 12/24): POST-CLOSE -- Christmas Eve half-day, regular session closed 1:00pm ET; now outside regular market hours, so per protocol SKIPPED stock scanning/trading entirely. Reconciled first: equity positions matched ledger exactly (SHOP 0.468989 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto check (mark vs today's-open, informational): BTC +2.59%, ETH +0.31%, SOL +1.24%, XRP +1.97% -- all modest, and cash is only $0.104793 (far below any crypto order minimum), so no crypto trade possible or taken regardless of signal. HELD SHOP, no trade. Cash $0.104793, position SHOP 0.468989 sh @ $179.5024 (last non-reg trade) = $84.18 -> ~$84.29 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
