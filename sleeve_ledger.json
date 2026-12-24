@@ -4,17 +4,17 @@
   "sleeve_momentum": {
     "label": "Momentum (trend-following)",
     "starting_value": 64.51,
-    "cash": 0.106489,
+    "cash": 0.104793,
     "positions": [
       {
-        "symbol": "MP",
-        "quantity": 2.280540,
+        "symbol": "SHOP",
+        "quantity": 0.468989,
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 86.62,
-    "previous_report_date": "2026-12-24T13:46Z",
-    "last_action": "2026-12-24T13:46Z (8:46am ET Thu 12/24): PRE-MARKET SESSION (regular hours open 9:30am ET) -- reconciled first: equity positions matched ledger exactly (MP 2.280540 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside regular hours, skipped stock scanning/trading per routine rules (equity market orders would be rejected). MP: prior regular close $40.08, pre-market last trade $37.9373 (bid/ask $37.93/$38.05) as of 8:46am ET -- held position, no rotation possible/evaluated pre-market. Checked crypto momentum (mark vs midnight-open, informational): BTC +3.19%, ETH +2.53%, SOL +2.39%, XRP +1.28% -- no signal actionable: no crypto position held and cash negligible ($0.106489) regardless, far below any crypto minimum order size. No trade. Cash $0.106489, position MP 2.280540 sh @ $37.9373 (pre-market) = $86.52 -> ~$86.62 sleeve value."
+    "previous_report_value": 85.85,
+    "previous_report_date": "2026-12-24T14:47Z",
+    "last_action": "2026-12-24T14:47Z (9:47am ET Thu 12/24): REGULAR SESSION (9:46am ET, market open). Reconciled first: equity positions matched ledger exactly (MP 2.280540 sh; BAC 1.425488 sh sleeve_quant untouched), zero crypto positions, no discrepancy. Ran saved momentum scan (scan_id 0207fc3b-f94d-40ae-9bbb-957474b51e08, 'Quality momentum scan': STOCK, %Chg(1W,close)>8%, mktcap>$2B, avgVol10d>500k) -- 21 matches; MP was NOT among them (dropped out of the momentum signal; MP fell from $40.08 close to ~$37.60, -6.2% on the day, well below the 1W>8% threshold). Top-cap qualifying candidate: SHOP (mktcap $229.6B, %Chg 1W +10.64%, avgVol10d 26.8M) -- clearly stronger/liquid vs MP's failed signal, so rotated: SOLD all MP 2.280540 sh @ avg $37.60 ($85.75 proceeds), BOUGHT SHOP $85.75 notional @ avg $182.84 = 0.468989 sh. Crypto check (mark vs prior-day open, informational): BTC +3.03%, ETH +2.49%, SOL +2.55%, XRP +2.24% -- no action, no crypto position/budget held. Cash $0.104793, position SHOP 0.468989 sh @ $182.84 = $85.75 -> ~$85.85 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
