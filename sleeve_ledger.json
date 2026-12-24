@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 86.31,
-    "previous_report_date": "2026-12-24T12:46Z",
-    "last_action": "2026-12-24T12:46Z (7:46am ET Thu 12/24): PRE-MARKET SESSION (regular hours open 9:30am ET) -- reconciled first: equity positions matched ledger exactly (MP 2.280540 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside regular hours, skipped stock scanning/trading per routine rules (equity market orders would be rejected). MP: prior regular close $40.08, pre-market last trade $37.80 (bid/ask $37.80/$38.00) as of 7:46am ET -- held position, no rotation possible/evaluated pre-market. Checked crypto momentum (mark vs midnight-open, informational): BTC +2.70%, ETH +2.25%, SOL +2.28%, XRP +0.75% -- no signal actionable: no crypto position held and cash negligible ($0.106489) regardless, far below any crypto minimum order size. No trade. Cash $0.106489, position MP 2.280540 sh @ $37.80 (pre-market) = $86.20 -> ~$86.31 sleeve value."
+    "previous_report_value": 86.62,
+    "previous_report_date": "2026-12-24T13:46Z",
+    "last_action": "2026-12-24T13:46Z (8:46am ET Thu 12/24): PRE-MARKET SESSION (regular hours open 9:30am ET) -- reconciled first: equity positions matched ledger exactly (MP 2.280540 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside regular hours, skipped stock scanning/trading per routine rules (equity market orders would be rejected). MP: prior regular close $40.08, pre-market last trade $37.9373 (bid/ask $37.93/$38.05) as of 8:46am ET -- held position, no rotation possible/evaluated pre-market. Checked crypto momentum (mark vs midnight-open, informational): BTC +3.19%, ETH +2.53%, SOL +2.39%, XRP +1.28% -- no signal actionable: no crypto position held and cash negligible ($0.106489) regardless, far below any crypto minimum order size. No trade. Cash $0.106489, position MP 2.280540 sh @ $37.9373 (pre-market) = $86.52 -> ~$86.62 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
