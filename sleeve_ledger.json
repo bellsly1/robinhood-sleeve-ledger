@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 66.96,
-    "previous_report_date": "2026-12-24T00:15Z",
-    "last_action": "2026-12-24T00:15Z (7:15pm ET Wed 12/23): AFTER MARKET CLOSE (regular session ended 4:00pm ET, in after-hours 4-8pm ET window) -- reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh; MP 2.280540 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Outside regular hours, skipped stock scanning/trading per routine rules. Ran saved majors-only crypto scan (scan_id 6473f624-a70e-4635-839e-ae9765247df4; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- crypto signal inactive. No trade -- low-turnover discipline, no signal change. Cash $0.107132, position BAC 1.425488 sh @ $46.97 (last non-reg trade) = $66.9552 -> ~$66.96 sleeve value."
+    "previous_report_value": 67.09,
+    "previous_report_date": "2026-12-24T02:15Z",
+    "last_action": "2026-12-24T02:15Z (9:15pm ET Wed 12/23): OVERNIGHT SESSION (regular session ended 4:00pm ET, after-hours ended 8:00pm ET) -- reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh; MP 2.280540 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Outside regular hours, skipped stock scanning/trading per routine rules. Ran saved majors-only crypto scan (scan_id 6473f624-a70e-4635-839e-ae9765247df4; CRYPTO, RSI(14,1d)<30, symbol ANY_OF BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE): 0 matches -- crypto signal inactive. No trade -- low-turnover discipline, no signal change. Cash $0.107132, position BAC 1.425488 sh @ $46.99 (latest non-reg trade) = $66.9837 -> ~$67.09 sleeve value."
   }
 }
