@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 67.73,
-    "previous_report_date": "2026-12-24T16:15Z",
-    "last_action": "2026-12-24T16:15Z (11:15am ET Thu 12/24): REGULAR SESSION (market open, Christmas Eve half-day, closes 1pm ET) -- reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh; SHOP 0.468989 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran saved oversold-quality-stocks scan (scan_id 8bd0d86d-972b-4601-ac8c-d5956da1d416; STOCK, mktcap>$2B, avgVol10d>500k, RSI(14,1d)<30): 56 matches, top-cap CRM (RSI 22.45, mktcap $122.4B). Checked held BAC's own RSI(14,1d): 46.30 -- risen off the oversold low but not yet near/above the ~55 reversion threshold -- reversion not complete, so HELD per low-turnover discipline (no rotation into CRM absent an actual signal change on BAC). Ran saved majors-only crypto scan (scan_id 6473f624-a70e-4635-839e-ae9765247df4): 0 matches -- crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh @ $47.435 = $67.62 -> ~$67.73 sleeve value."
+    "previous_report_value": 67.62,
+    "previous_report_date": "2026-12-24T18:15Z",
+    "last_action": "2026-12-24T18:15Z (1:15pm ET Thu 12/24): POST-CLOSE -- Christmas Eve half-day, regular session closed 1:00pm ET (venue_last_trade_time on BAC was 12:59:59pm ET, confirming close); now outside regular market hours, so per protocol SKIPPED stock scanning/trading entirely (no RSI check run on held BAC this cycle). Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh; SHOP 0.468989 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran saved majors-only crypto scan (scan_id 6473f624-a70e-4635-839e-ae9765247df4; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive, no crypto position/budget held. No trade -- HELD BAC per low-turnover discipline. Cash $0.107132, position BAC 1.425488 sh @ $47.364 (last post-close trade) = $67.52 -> ~$67.62 sleeve value."
   }
 }
