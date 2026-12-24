@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 87.76,
-    "previous_report_date": "2026-12-24T00:46Z",
-    "last_action": "2026-12-24T01:46Z (8:46pm ET Wed 12/23): OVERNIGHT SESSION (regular session ended 4:00pm ET, after-hours ended 8:00pm ET) -- reconciled first: equity positions matched ledger exactly (MP 2.280540 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside regular hours, skipped stock scanning/trading per routine rules (equity market orders would be rejected). MP: last regular-session trade $40.08 (prev close $40.08), latest non-reg trade $38.30 as of 8:43pm ET -- held position, no rotation possible/evaluated overnight. Checked crypto momentum (mark vs midnight-open, informational): BTC -0.24%, ETH +0.41%, SOL +0.76%, XRP +1.03% -- no signal strong enough to act on, and cash negligible ($0.106489) regardless, far below any crypto minimum order size. No trade. Cash $0.106489, position MP 2.280540 sh @ $38.30 (ext hours) = $87.3447 -> ~$87.45 sleeve value."
+    "previous_report_value": 87.11,
+    "previous_report_date": "2026-12-24T02:46Z",
+    "last_action": "2026-12-24T02:46Z (9:46pm ET Wed 12/23): OVERNIGHT SESSION (regular session ended 4:00pm ET, after-hours ended 8:00pm ET) -- reconciled first: equity positions matched ledger exactly (MP 2.280540 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Outside regular hours, skipped stock scanning/trading per routine rules (equity market orders would be rejected). MP: last regular-session trade $40.08 (prev close $40.08), latest non-reg trade $38.15 as of 9:46pm ET -- held position, no rotation possible/evaluated overnight. Checked crypto momentum (mark vs midnight-open, informational): BTC -0.10%, ETH +0.61%, SOL +0.88%, XRP +1.21% -- no signal strong enough to act on, and cash negligible ($0.106489) regardless, far below any crypto minimum order size. No trade. Cash $0.106489, position MP 2.280540 sh @ $38.15 (ext hours) = $87.0026 -> ~$87.11 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
