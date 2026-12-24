@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 84.33,
-    "previous_report_date": "2026-12-24T20:46Z",
-    "last_action": "2026-12-24T20:46Z (3:46pm ET Thu 12/24): POST-CLOSE -- Christmas Eve half-day, regular session closed 1:00pm ET (SHOP venue_last_trade_time 12:59:59.997 ET confirms); still outside regular market hours, so per protocol SKIPPED stock scanning/trading entirely. Reconciled first: equity positions matched ledger exactly (SHOP 0.468989 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto check (mark vs today's-open, informational): BTC +2.64%, ETH +0.75%, SOL +1.68%, XRP +2.00% -- all modest, and cash is only $0.104793 (far below any crypto order minimum), so no crypto trade possible or taken regardless of signal. HELD SHOP, no trade. Cash $0.104793, position SHOP 0.468989 sh @ $179.5782 (last non-reg trade) = $84.22 -> ~$84.33 sleeve value."
+    "previous_report_value": 84.18,
+    "previous_report_date": "2026-12-24T21:46Z",
+    "last_action": "2026-12-24T21:46Z (4:46pm ET Thu 12/24): POST-CLOSE -- Christmas Eve half-day already closed at 1:00pm ET; now also past the regular 4:00pm ET close (SHOP last_trade_price venue time 17:59:59 UTC = 12:59:59pm ET confirms the half-day close, current time is in after-hours 4-8pm ET window), so per protocol SKIPPED stock scanning/trading entirely. Reconciled first: equity positions matched ledger exactly (SHOP 0.468989 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto check (mark vs today's-open, informational): BTC +2.87%, ETH +1.11%, SOL +2.01%, XRP +2.04% -- all modest and roughly uniform (no clear outlier), and cash is only $0.104793 (far below any crypto order minimum), so no crypto trade possible or taken regardless of signal. HELD SHOP, no trade. Cash $0.104793, position SHOP 0.468989 sh @ $179.2683 (last non-reg trade, more recent than the 1pm regular close) = $84.07 -> ~$84.18 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
