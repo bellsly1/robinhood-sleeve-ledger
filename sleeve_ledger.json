@@ -13,8 +13,8 @@
       }
     ],
     "previous_report_value": 84.18,
-    "previous_report_date": "2026-12-25T05:46Z",
-    "last_action": "2026-12-25T05:46Z (12:46am ET Fri 12/25): OVERNIGHT SESSION -- Christmas Day market holiday, closed all day. Per protocol SKIPPED stock scanning/trading. Reconciled first: equity positions matched ledger exactly (SHOP 0.468989 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto check (mark vs today's-open, informational): XRP +1.00%, BTC +0.88%, ETH +0.82%, SOL +0.66% -- all modestly positive but cash is only $0.104793 (far below any crypto order minimum), so no crypto trade possible or taken regardless of signal. HELD SHOP, no trade. Cash $0.104793, position SHOP 0.468989 sh @ $179.2683 (last non-reg trade, unchanged) = $84.07 -> ~$84.18 sleeve value."
+    "previous_report_date": "2026-12-25T07:46Z",
+    "last_action": "2026-12-25T07:46Z (2:46am ET Fri 12/25): OVERNIGHT SESSION -- Christmas Day market holiday, closed all day. Per protocol SKIPPED stock scanning/trading. Reconciled first: equity positions matched ledger exactly (SHOP 0.468989 sh; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto check (mark vs today's-open, informational): XRP +0.56%, BTC +0.52%, ETH +0.41%, SOL +0.24% -- all modestly positive but cash is only $0.104793 (far below any crypto order minimum), so no crypto trade possible or taken regardless of signal. HELD SHOP, no trade. Cash $0.104793, position SHOP 0.468989 sh @ $179.2683 (last non-reg trade, unchanged) = $84.08 -> ~$84.18 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
