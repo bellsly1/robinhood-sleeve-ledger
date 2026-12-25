@@ -28,7 +28,7 @@
       }
     ],
     "previous_report_value": 67.75,
-    "previous_report_date": "2026-12-24T23:15Z",
-    "last_action": "2026-12-24T23:15Z (6:15pm ET Thu 12/24): POST-CLOSE -- Christmas Eve half-day already closed 1:00pm ET, and now also past the regular 4:00pm ET close (in the 4-8pm ET after-hours window), so per protocol SKIPPED stock scanning/trading entirely (no RSI check run on held BAC this cycle). Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh; SHOP 0.468989 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran saved majors-only crypto scan (scan_id 6473f624-a70e-4635-839e-ae9765247df4; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive, no crypto position/budget held. No trade -- HELD BAC per low-turnover discipline. Cash $0.107132, position BAC 1.425488 sh @ $47.45 (last non-reg trade) = $67.64 -> ~$67.75 sleeve value."
+    "previous_report_date": "2026-12-25T00:15Z",
+    "last_action": "2026-12-25T00:15Z (7:15pm ET Thu 12/24): POST-CLOSE -- past the regular 4:00pm ET close, in the 4-8pm ET after-hours window, so per protocol SKIPPED stock scanning/trading entirely (no RSI check run on held BAC this cycle). Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh; SHOP 0.468989 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran new majors-only crypto scan (scan_id 45488a63-e0df-4f59-96e6-6bd919ccefc3; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30; prior saved scan id from last run no longer exists): 0 matches -- crypto signal inactive, no crypto position/budget held. No trade -- HELD BAC per low-turnover discipline. Cash $0.107132, position BAC 1.425488 sh @ $47.45 (last non-reg trade) = $67.64 -> ~$67.75 sleeve value."
   }
 }
