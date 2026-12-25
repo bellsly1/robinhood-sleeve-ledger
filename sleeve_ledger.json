@@ -28,7 +28,7 @@
       }
     ],
     "previous_report_value": 67.75,
-    "previous_report_date": "2026-12-25T19:15Z",
-    "last_action": "2026-12-25T19:15Z (2:15pm ET Fri 12/25): Christmas Day market holiday, closed all day. Per protocol SKIPPED stock scanning/trading. Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh; SHOP 0.468989 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Re-ran majors-only crypto scan (scan_id 45488a63-e0df-4f59-96e6-6bd919ccefc3; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive, no crypto position/budget held. No trade -- HELD BAC per low-turnover discipline. Cash $0.107132, position BAC 1.425488 sh @ $47.45 (last non-reg trade) = $67.64 -> ~$67.75 sleeve value."
+    "previous_report_date": "2026-12-25T23:15Z",
+    "last_action": "2026-12-25T23:15Z (6:15pm ET Fri 12/25): Christmas Day market holiday, closed all day (also past regular hours regardless). Per protocol SKIPPED stock scanning/trading. Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh; SHOP 0.468989 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Re-ran majors-only crypto scan (scan_id 45488a63-e0df-4f59-96e6-6bd919ccefc3; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive, no crypto position/budget held. No trade -- HELD BAC per low-turnover discipline. Cash $0.107132, position BAC 1.425488 sh @ $47.45 (last non-reg trade) = $67.64 -> ~$67.75 sleeve value."
   }
 }
