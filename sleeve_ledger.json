@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 81.50,
-    "previous_report_date": "2026-12-28T15:47Z",
-    "last_action": "2026-12-28T17:47Z (12:47pm ET Mon 12/28): Regular market hours open (9:30am-4pm ET). Reconciled first: equity positions matched ledger exactly (NLST 13.367830 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran stock momentum scan (scan_id 635df848-8a65-409f-a7d8-32a85e1e09d8; STOCK, %Change 1W close >8%, mkt cap >$2B, avg vol(10d) >500k): held NLST still qualifies (%Change 1W +13.67%, mkt cap $2.07B, avg vol(10d) 1.89M, relative volume 3.61) and is at least as strong as the only other match USAR (%Change 1W +12.80%, mkt cap $2.29B, avg vol(10d) 49.9M, relative volume 1.67) -- not clearly stronger, so no rotation. HELD (no trade). Crypto check (mark vs prior-close open): BTC +0.56%, ETH -0.91%, SOL -0.26%, XRP -2.51% -- no bullish crypto signal. Cash $0.101467, position NLST 13.367830 sh @ $6.07 = $81.14 -> ~$81.25 sleeve value."
+    "previous_report_value": 80.84,
+    "previous_report_date": "2026-12-28T18:46Z",
+    "last_action": "2026-12-28T18:46Z (1:46pm ET Mon 12/28): Regular market hours open (9:30am-4pm ET). Reconciled first: equity positions matched ledger exactly (NLST 13.367830 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran stock momentum scan (scan_id 635df848-8a65-409f-a7d8-32a85e1e09d8; STOCK, %Change 1W close >8%, mkt cap >$2B, avg vol(10d) >500k): held NLST still qualifies (%Change 1W +13.11%, mkt cap $2.07B, avg vol(10d) 1.89M, relative volume 4.13) and remains at least as strong as the only other match USAR (%Change 1W +12.31%, mkt cap $2.29B, avg vol(10d) 49.9M, relative volume 1.87) -- NLST actually leads on %change and relative volume, so not clearly weaker; no rotation. HELD (no trade). Crypto check (mark vs prior-close open): BTC +0.42%, ETH -0.99%, SOL -0.23%, XRP -2.07% -- no bullish crypto signal. Cash $0.101467, position NLST 13.367830 sh @ $6.04 = $80.74 -> ~$80.84 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
