@@ -4,17 +4,17 @@
   "sleeve_momentum": {
     "label": "Momentum (trend-following)",
     "starting_value": 64.51,
-    "cash": 0.103134,
+    "cash": 0.101467,
     "positions": [
       {
-        "symbol": "USAR",
-        "quantity": 12.333333,
+        "symbol": "NLST",
+        "quantity": 13.367830,
         "asset_class": "equity"
       }
     ],
     "previous_report_value": 81.50,
     "previous_report_date": "2026-12-28T15:47Z",
-    "last_action": "2026-12-28T15:47Z (10:47am ET Mon 12/28): Regular market hours open (9:30am-4pm ET). Reconciled first: zero equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Ran stock momentum scan (STOCK, %Change 1W close >8%, mkt cap >$2B, avg vol(10d) >500k): 1 match -- USAR (USA Rare Earth): %Change 1W +8.27%, mkt cap $2.29B, avg vol(10d) 49.9M, relative volume 1.13 (>1.0, preferred). Clearly qualifying candidate while sleeve was in cash, so BOUGHT: $81.40 market order (order 6b328475-f17b-41d7-b2b5-18185d0197ae, filled 12.333333 sh avg $6.60, $0 fees). Crypto check (mark vs prior-close open): BTC +0.70%, ETH -1.06%, SOL -0.38%, XRP -2.18% -- only BTC marginally positive, not a clear bullish signal, so no crypto rotation. Cash $0.103134, position USAR 12.333333 sh @ $6.60 = $81.40 -> ~$81.50 sleeve value."
+    "last_action": "2026-12-28T16:47Z (11:47am ET Mon 12/28): Regular market hours open (9:30am-4pm ET). Reconciled first: equity positions matched ledger exactly (USAR 12.333333 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Re-ran stock momentum scan (scan_id 635df848-8a65-409f-a7d8-32a85e1e09d8; STOCK, %Change 1W close >8%, mkt cap >$2B, avg vol(10d) >500k): USAR no longer matched (fundamentals confirm mkt cap $2.82B and avg vol 10d 49.9M still pass, so it failed the 1W %change>8% leg -- momentum faded) while NLST (Netlist) newly qualified: %Change 1W +14.05%, mkt cap $2.07B, avg vol(10d) 1.89M, relative volume 1.86 (>1.0, preferred, clearly stronger signal than USAR's own entry signal). Since held position no longer qualified and a clearly-qualifying candidate existed, ROTATED: SOLD USAR market order (order 6b32929d-0165-4518-b822-f8a966aaaba9, filled 12.333333 sh avg $6.535, $0 fees, proceeds $80.598333), then BOUGHT NLST $80.60 market order (order 6b3292ad-9a54-463a-a2ef-60366fd61209, filled 13.367830 sh avg $6.0294, $0 fees). Crypto check (mark vs prior-close open): BTC +0.16%, ETH -1.11%, SOL -0.77%, XRP -2.70% -- no bullish crypto signal, equity rotation preferred. Cash $0.101467, position NLST 13.367830 sh @ ~$6.0322 = ~$80.65 -> ~$80.75 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
