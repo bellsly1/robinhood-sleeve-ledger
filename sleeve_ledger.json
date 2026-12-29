@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 82.78,
-    "previous_report_date": "2026-12-28T23:47Z",
-    "last_action": "2026-12-28T23:47Z (6:46pm ET Mon 12/28): After-hours (4pm-8pm ET), outside regular market hours (9:30am-4pm ET) -- stock scanning/trading skipped per protocol (equity market orders would be rejected). Reconciled first: equity positions matched ledger exactly (NLST 13.367830 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto check (mark vs prior-close open): BTC +1.68%, ETH +1.30%, SOL +1.57%, XRP -0.69% -- mild broad crypto upside, no standout signal, and equity position untradeable right now regardless, so HELD (no trade). Cash $0.101467, position NLST 13.367830 sh @ $6.1851 (after-hours) = $82.68 -> ~$82.78 sleeve value."
+    "previous_report_value": 82.87,
+    "previous_report_date": "2026-12-29T02:46Z",
+    "last_action": "2026-12-29T02:46Z (9:46pm ET Mon 12/28): Overnight session (8pm-7am ET), outside regular market hours (9:30am-4pm ET) -- stock scanning/trading skipped per protocol (equity market orders would be rejected). Reconciled first: equity positions matched ledger exactly (NLST 13.367830 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto check (mark vs prior-close open): BTC +1.20%, ETH +0.99%, SOL +1.31%, XRP -1.44% -- mild broad crypto upside ex-XRP, no standout signal, and equity position untradeable right now regardless, so HELD (no trade). Cash $0.101467, position NLST 13.367830 sh @ $6.19 (overnight) = $82.77 -> ~$82.87 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
