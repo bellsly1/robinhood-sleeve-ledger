@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 67.38,
-    "previous_report_date": "2026-12-28T20:15Z",
-    "last_action": "2026-12-28T20:15Z (3:15pm ET Mon 12/28): Regular market hours open (9:30am-4pm ET). Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh; NLST 13.367830 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Checked held BAC's RSI(14,1d): 50.74 (unchanged from 1:15pm check -- today's daily bar has not closed yet) -- not yet risen above ~55, reversion not complete, so per low-turnover discipline HELD (no sell). Re-ran stock oversold scan (scan_id 8bd0d86d-972b-4601-ac8c-d5956da1d416; STOCK, mkt cap >$2B, avg vol(10d) >500k, RSI(14,1d)<30): 31 matches, same set as prior check (e.g. CRM RSI 27.2, LEN RSI 24.9, FFIN RSI 21.9) -- not actionable since sleeve is not in cash. Re-ran majors-only crypto scan (scan_id dc33a54f-c0fb-45a5-8ee2-5473249270fd; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh @ $47.195 = $67.28 -> ~$67.38 sleeve value."
+    "previous_report_value": 67.41,
+    "previous_report_date": "2026-12-29T00:15Z",
+    "last_action": "2026-12-29T00:15Z (7:15pm ET Mon 12/28): After-hours (4pm-8pm ET), outside regular market hours (9:30am-4pm ET) -- stock scanning/trading and BAC RSI check skipped per protocol (equity market orders would be rejected). Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; NLST 13.367830 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Re-ran majors-only crypto scan (scan_id dc33a54f-c0fb-45a5-8ee2-5473249270fd; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh @ $47.2133 (after-hours) = $67.30 -> ~$67.41 sleeve value."
   }
 }
