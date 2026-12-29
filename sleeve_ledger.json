@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 67.38,
-    "previous_report_date": "2026-12-29T15:15Z",
-    "last_action": "2026-12-29T15:15Z (10:15am ET Tue 12/29): Regular market hours (9:30am-4pm ET). Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; USAR 11.080637 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Checked held BAC's RSI(14,1d): 49.13 -- not yet risen to the ~55 take-profit threshold, so held (no sell). Ran oversold-quality-stocks scan (scan_id 8bd0d86d-972b-4601-ac8c-d5956da1d416; mktcap>$2B, avgvol10d>500k, RSI14<30): 28 qualifiers (CRM RSI 26.8, WSM 28.6, LEN 27.7, FIVE 25.3, TTC 25.8, BPOP 27.1, FIG 29.7, PB 29.1, etc.) but no cash available to enter any ($0.107132, below $1 order minimum) and BAC not yet reverted, so no rotation. Ran majors-only crypto scan (scan_id dc33a54f-c0fb-45a5-8ee2-5473249270fd; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh @ $47.195 = $67.28 -> ~$67.38 sleeve value."
+    "previous_report_value": 67.36,
+    "previous_report_date": "2026-12-29T18:15Z",
+    "last_action": "2026-12-29T18:15Z (1:15pm ET Tue 12/29): Regular market hours (9:30am-4pm ET). Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; USAR 11.080637 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Checked held BAC's RSI(14,1d): 49.13 -- unchanged from last check, not yet risen to the ~55 take-profit threshold, so held (no sell). Ran oversold-quality-stocks scan (scan_id 8bd0d86d-972b-4601-ac8c-d5956da1d416; mktcap>$2B, avgvol10d>500k, RSI14<30): 28 qualifiers (CRM RSI 26.8, WSM 28.6, LEN 27.7, FIVE 25.3, TTC 25.8, BPOP 27.1, FIG 29.7, PB 29.1, etc.) but no cash available to enter any ($0.107132, below $1 order minimum) and BAC not yet reverted, so no rotation. Ran majors-only crypto scan (scan_id dc33a54f-c0fb-45a5-8ee2-5473249270fd; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh @ $47.18 = $67.25 -> ~$67.36 sleeve value."
   }
 }
