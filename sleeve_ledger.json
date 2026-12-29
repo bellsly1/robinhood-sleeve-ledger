@@ -4,17 +4,17 @@
   "sleeve_momentum": {
     "label": "Momentum (trend-following)",
     "starting_value": 64.51,
-    "cash": 0.101467,
+    "cash": 0.109975,
     "positions": [
       {
-        "symbol": "NLST",
-        "quantity": 13.367830,
+        "symbol": "USAR",
+        "quantity": 11.080637,
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 86.32,
-    "previous_report_date": "2026-12-29T13:46Z",
-    "last_action": "2026-12-29T13:46Z (8:46am ET Tue 12/29): Pre-market session (7:00-9:30am ET), outside regular market hours (9:30am-4pm ET) -- stock scanning/trading skipped per protocol (equity market orders would be rejected). Reconciled first: equity positions matched ledger exactly (NLST 13.367830 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto check (mark vs prior-close open): BTC -2.03%, ETH -2.30%, SOL -1.23%, XRP -2.47% -- all four negative, no actionable signal; equity position untradeable right now regardless, and sleeve cash ($0.10) is far below any order minimum so no rotation into crypto is possible anyway. HELD (no trade). Cash $0.101467, position NLST 13.367830 sh @ $6.45 (pre-market) = $86.22 -> ~$86.32 sleeve value."
+    "previous_report_value": 83.16,
+    "previous_report_date": "2026-12-29T14:47Z",
+    "last_action": "2026-12-29T14:47Z (9:47am ET Tue 12/29): Regular market hours (9:30am-4pm ET) -- ran stock momentum scan (scan_id 635df848-8a65-409f-a7d8-32a85e1e09d8). Reconciled first: equity positions matched ledger exactly (NLST 13.367830 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Scan returned 3 qualifiers: NLST (held, 1W +18.3%, today +1.1%), USAR (1W +23.5%, today +9.2%, avg vol 62.8M vs NLST's 2.4M), YOU (1W +13.2%, today +6.3%). NLST still qualified but USAR was clearly stronger on both weekly and same-day momentum plus far greater liquidity -- not a marginal difference, so ROTATED: sold all NLST (13.367830 sh @ avg $6.2567 = $83.6385) and bought USAR with $83.63 (avg fill $7.5474/sh, 11.080637 sh). Crypto check (mark vs prior-close open): BTC -1.80%, ETH -1.97%, SOL -0.75%, XRP -2.24% -- all negative, no crypto signal. Cash $0.109975, position USAR 11.080637 sh @ $7.495 = $83.05 -> ~$83.16 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
