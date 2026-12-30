@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 67.29,
-    "previous_report_date": "2026-12-30T00:15Z",
-    "last_action": "2026-12-30T00:15Z (7:15pm ET Tue 12/29): Market closed (after-hours, regular hours ended 4:00pm ET) -- skipped stock scanning/trading per rules. Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; USAR 11.080637 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran majors-only crypto scan (scan_id dc33a54f-c0fb-45a5-8ee2-5473249270fd; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. Cash ($0.107132) also below the $1 order minimum, so no trade would be executable regardless. No trade. Cash $0.107132, position BAC 1.425488 sh @ $47.13 (after-hours) = $67.19 -> ~$67.29 sleeve value."
+    "previous_report_value": 67.39,
+    "previous_report_date": "2026-12-30T02:15Z",
+    "last_action": "2026-12-30T02:15Z (9:15pm ET Tue 12/29): Market closed (overnight session, regular hours ended 4:00pm ET, after-hours ended 8:00pm ET) -- skipped stock scanning/trading per rules. Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; USAR 11.080637 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Ran majors-only crypto scan (scan_id dc33a54f-c0fb-45a5-8ee2-5473249270fd; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. Cash ($0.107132) also below the $1 order minimum, so no trade would be executable regardless. No trade. Cash $0.107132, position BAC 1.425488 sh @ $47.20 (overnight) = $67.28 -> ~$67.39 sleeve value."
   }
 }
