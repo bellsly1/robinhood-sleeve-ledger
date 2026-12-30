@@ -13,8 +13,8 @@
       }
     ],
     "previous_report_value": 80.11,
-    "previous_report_date": "2026-12-30T02:46Z",
-    "last_action": "2026-12-30T02:46Z (9:46pm ET Tue 12/29): Market closed (overnight session, regular hours ended 4:00pm ET, after-hours ended 8:00pm ET) -- skipped stock scanning/trading per rules; noted current equity holdings instead. Reconciled first: equity positions matched ledger exactly (USAR 11.080637 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto check (mark vs prior-close open): BTC -2.28%, ETH -2.59%, SOL -1.63%, XRP -2.96% -- all negative, no crypto signal. Cash ($0.109975) is also below the $1 order minimum, so no trade would be executable regardless. No trade. Cash $0.109975, position USAR 11.080637 sh @ $7.22 (overnight) = $80.00 -> ~$80.11 sleeve value."
+    "previous_report_date": "2026-12-30T03:46Z",
+    "last_action": "2026-12-30T03:46Z (10:46pm ET Tue 12/29): Market closed (overnight session, regular hours ended 4:00pm ET, after-hours ended 8:00pm ET) -- skipped stock scanning/trading per rules; noted current equity holdings instead. Reconciled first: equity positions matched ledger exactly (USAR 11.080637 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Crypto check (mark vs prior-close open): BTC -2.15%, ETH -2.32%, SOL -1.47%, XRP -2.69% -- all negative, no crypto signal. Cash ($0.109975) is also below the $1 order minimum, so no trade would be executable regardless. No trade. Cash $0.109975, position USAR 11.080637 sh @ $7.22 (overnight) = $80.00 -> ~$80.11 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
