@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 67.25,
-    "previous_report_date": "2026-12-30T14:15Z",
-    "last_action": "2026-12-30T14:15Z (9:15am ET Wed 12/30): Pre-market session (7:00-9:30am ET; regular hours 9:30am-4:00pm ET) -- skipped stock scanning/trading per rules. Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; USAR 11.080637 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Checked held BAC's RSI(14,1d) informationally = 48.54 (not >=~55, reversion not complete) -- no action warranted even if in-hours. Reused saved majors-only crypto scan (scan_id dc33a54f-c0fb-45a5-8ee2-5473249270fd; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. Cash ($0.107132) also below the $1 order minimum, so no trade would be executable regardless. No trade. Cash $0.107132, position BAC 1.425488 sh @ $47.1036 (pre-market) = $67.1456 -> ~$67.25 sleeve value."
+    "previous_report_value": 67.07,
+    "previous_report_date": "2026-12-30T15:15Z",
+    "last_action": "2026-12-30T15:15Z (10:15am ET Wed 12/30): Regular market hours (9:30am-4:00pm ET) -- ran full scan. Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; USAR 11.080637 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Held BAC's RSI(14,1d) = 49.16 -- below the ~55 reversion threshold, so reversion not complete and no profit-take. Ran saved stock scan (scan_id 543c7490-a2c0-496d-bccf-704e93cbd2cf; STOCK, mcap>$2B, avg vol(10d)>500k, RSI(14,1d)<30): 34 oversold candidates (CRM, WSM, LEN, FIVE, TTC, SSB, BPOP, FIG, and 26 smaller-cap regional banks etc., RSI 21-30) -- but already holding BAC and not in cash, so no rotation (low-turnover rule; cash $0.107132 is below the $1 minimum regardless). Reused saved majors-only crypto scan (scan_id dc33a54f-c0fb-45a5-8ee2-5473249270fd; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh @ $46.9721 = $66.9582 -> ~$67.07 sleeve value."
   }
 }
