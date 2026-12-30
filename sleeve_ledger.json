@@ -4,17 +4,17 @@
   "sleeve_momentum": {
     "label": "Momentum (trend-following)",
     "starting_value": 64.51,
-    "cash": 0.109975,
+    "cash": 0.101422,
     "positions": [
       {
-        "symbol": "USAR",
-        "quantity": 11.080637,
+        "symbol": "S",
+        "quantity": 1.803346,
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 80.8845,
-    "previous_report_date": "2026-12-30T12:46Z",
-    "last_action": "2026-12-30T15:46Z (10:46am ET Wed 12/30): Regular market hours (9:30am-4:00pm ET) -- re-ran stock momentum scan (scan_id 635df848-8a65-409f-a7d8-32a85e1e09d8; STOCK, %Chg 1W close >8%, mcap >$2B, avg vol(10d) >500k). Reconciled first: equity positions matched ledger exactly (USAR 11.080637 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. USAR still qualifies (1W chg +11.16%, mcap $2.72B, avg vol 72.5M) despite a -6.4% intraday pullback to $6.77. Strongest alternatives: NLST (+26.17% 1W, mcap $2.53B, similar volatile microcap, rel vol 0.21) and BB (+10.69% 1W, mcap $7.63B, rel vol 1.12 -- the one name above 1.0x volume) -- BB's larger cap and real relative volume are noted, but its 1W change is not higher than USAR's and the gap isn't a clear edge, so held rather than churned. Crypto check (mark vs prior-close open): BTC +1.75%, ETH +1.93%, SOL +1.27%, XRP +0.07% -- mildly positive but cash ($0.109975) is below the $1 order minimum regardless. Held USAR. No trade. Cash $0.109975, position USAR 11.080637 sh @ $6.77 = $75.0159 -> ~$75.13 sleeve value."
+    "previous_report_value": 75.13,
+    "previous_report_date": "2026-12-30T15:46Z",
+    "last_action": "2026-12-30T16:47Z (11:47am ET Wed 12/30): Regular market hours (9:30am-4:00pm ET) -- re-ran stock momentum scan (scan_id 635df848-8a65-409f-a7d8-32a85e1e09d8). Reconciled first: equity positions matched ledger exactly (USAR 11.080637 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. USAR still technically qualified (1W chg +9.25%, mcap $2.72B, avg vol 72.5M) but was down -8.0% intraday with weak relative volume (0.28). SentinelOne (S) stood out as clearly stronger: 1W chg +18.2% (~2x USAR's), relative volume 1.42 (active buying confirmed today), up +11.7% intraday vs USAR's -8.0% drop, larger/more liquid mcap $12.69B. This was a clear edge, not marginal noise, so rotated: sold all 11.080637 USAR sh @ avg $6.6613 (proceeds $73.8114, no fees), bought S with $73.82 notional -> filled 1.803346 sh @ avg $40.935. Crypto check (mark vs prior-close open): BTC +1.51%, ETH +1.70%, SOL +0.63%, XRP -0.28% -- no crypto action; all sleeve cash was consumed by the equity rotation this round anyway. Cash $0.101422, position S 1.803346 sh @ $40.92 = $73.80 -> ~$73.90 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
