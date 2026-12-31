@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 69.48,
-    "previous_report_date": "2026-12-31T21:46Z",
-    "last_action": "2026-12-31T21:46Z (4:46pm ET Thu 12/31): Regular session CLOSED (market closed 4:00pm ET; now in after-hours 4-8pm ET window) -- skipped stock scanning/trading per rules. Reconciled first: equity positions matched ledger exactly (FCX 1.232289 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions either sleeve, no discrepancy. Held FCX: today's regular-session move was strongly positive (+12.49% vs prior close $50.03, last price $56.28-56.30 after-hours) -- consistent with the 3:46pm scan confirming it as the strongest qualifying momentum name; no equity trading possible/needed now anyway. Crypto check (mark vs prior-close/midnight-ET open): BTC -3.73%, ETH -3.04%, SOL -2.22%, XRP -3.58% -- all negative, no crypto trade. Held, no trade (cash $0.10501258 is below any tradable size regardless). Cash $0.10501258, position FCX 1.232289 sh @ $56.2985 (last non-reg trade) = $69.38 -> ~$69.48 sleeve value."
+    "previous_report_value": 69.44,
+    "previous_report_date": "2026-12-31T22:46Z",
+    "last_action": "2026-12-31T22:46Z (5:46pm ET Thu 12/31): After-hours session (4-8pm ET window; regular market closed 4:00pm) -- skipped stock scanning/trading per rules, just noting current equity holding. Reconciled first: equity positions matched ledger exactly (FCX 1.232289 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions either sleeve, no discrepancy. Held FCX (still the strongest qualifying momentum name per the 3:46pm scan; today's regular session closed +12.49% vs prior close $50.03) -- no equity trading possible anyway outside regular hours. Crypto check (mark vs prior-close/midnight-ET open): BTC -3.30%, ETH -2.37%, SOL -1.80%, XRP -3.52% -- all negative, no crypto trade. Held, no trade (cash $0.10501258 is below any tradable size regardless). Cash $0.10501258, position FCX 1.232289 sh @ $56.2615 (last non-reg trade) = $69.33 -> ~$69.44 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
