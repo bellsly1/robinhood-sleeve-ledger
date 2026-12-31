@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 66.12,
-    "previous_report_date": "2026-12-31T17:15Z",
-    "last_action": "2026-12-31T17:15Z (12:15pm ET Thu 12/31): Regular session open -- reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; FCX 1.232289 sh sleeve_momentum, untouched), zero crypto positions either sleeve, no discrepancy. Ran stock scan (scan_id e5266e51-c272-4235-b7e5-743376ffc161; STOCK, mktcap>$2B, avgvol(10d)>500k, RSI(14,1d)<30): 53 matches (CRM, WSM, LEN, BSY, FIVE, etc.) -- BAC not among them, confirming it is no longer oversold. Checked held BAC's RSI(14,1d) = 45.17 -- still below the ~55 reversion threshold, so reversion not complete; held rather than rotate (low-turnover). Ran majors-only crypto scan (scan_id 9806bff0-6e68-4214-bfdd-3740e5405ab4; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh @ $46.31 = $66.01 -> ~$66.12 sleeve value."
+    "previous_report_value": 65.99,
+    "previous_report_date": "2026-12-31T18:15Z",
+    "last_action": "2026-12-31T18:15Z (1:15pm ET Thu 12/31): Regular session open -- reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; FCX 1.232289 sh sleeve_momentum, untouched), zero crypto positions either sleeve, no discrepancy. Re-ran saved stock scan (scan_id e5266e51-c272-4235-b7e5-743376ffc161; STOCK, mktcap>$2B, avgvol(10d)>500k, RSI(14,1d)<30): 53 matches (CRM, WSM, LEN, BSY, FIVE, etc.) -- BAC not among them, confirming it is no longer oversold. Checked held BAC's RSI(14,1d) = 45.46 -- still below the ~55 reversion threshold, so reversion not complete; held rather than rotate (low-turnover). Re-ran saved majors-only crypto scan (scan_id 9806bff0-6e68-4214-bfdd-3740e5405ab4; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh @ $46.215 = $65.88 -> ~$65.99 sleeve value."
   }
 }
