@@ -14,7 +14,7 @@
     ],
     "previous_report_value": 71.6,
     "previous_report_date": "2026-12-31T12:46Z",
-    "last_action": "2026-12-31T12:46Z (7:46am ET Thu 12/31): Pre-market session (7:00-9:30am ET; equity scan/trading skipped per rule) -- reconciled first: equity positions matched ledger exactly (S 1.803346 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held S (no new scan run outside market hours). Crypto check (mark vs prior-close open): BTC -0.65%, ETH -0.46%, SOL +1.71%, XRP -1.07% -- SOL positive but cash ($0.101422) is below the $1 order minimum regardless, so no crypto trade possible. No trade. Cash $0.101422, position S 1.803346 sh @ $39.65 (last non-reg trade) = $71.50 -> ~$71.60 sleeve value."
+    "last_action": "2026-12-31T13:46Z (8:46am ET Thu 12/31): Pre-market session (7:00-9:30am ET; equity scan/trading skipped per rule) -- reconciled first: equity positions matched ledger exactly (S 1.803346 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions, no discrepancy. Held S (no new scan run outside market hours). Crypto check (mark vs prior-close open): BTC -0.90%, ETH -0.67%, SOL +1.81%, XRP -1.38% -- SOL positive but cash ($0.101422) is below the $1 order minimum regardless, so no crypto trade possible. No trade. Cash $0.101422, position S 1.803346 sh @ $39.49 (last non-reg trade) = $71.22 -> ~$71.32 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
