@@ -4,17 +4,17 @@
   "sleeve_momentum": {
     "label": "Momentum (trend-following)",
     "starting_value": 64.51,
-    "cash": 0.101422,
+    "cash": 0.10501258,
     "positions": [
       {
-        "symbol": "S",
-        "quantity": 1.803346,
+        "symbol": "FCX",
+        "quantity": 1.232289,
         "asset_class": "equity"
       }
     ],
     "previous_report_value": 71.6,
-    "previous_report_date": "2026-12-31T12:46Z",
-    "last_action": "2026-12-31T14:46Z (9:46am ET Thu 12/31): Regular session open -- reconciled first: equity positions matched ledger exactly (S 1.803346 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions either sleeve, no discrepancy. Ran saved momentum scan (scan_id 635df848-8a65-409f-a7d8-32a85e1e09d8; STOCK, %Chg(1W,close)>8%, mktcap>$2B, avgvol(10d)>500k): 15 matches including S itself (1W +14.46%, mktcap $13.7B, avgvol(10d) 11.6M sh -- strongest liquidity/quality in the set). Higher 1W movers (NLST +24.7%, TGB +17.1%, RBRK +17.3%) are smaller/thinner names near the cap floor with weak relative volume (TGB 2.10 strongest; others <0.25 incl. S's own 0.059) -- not clearly stronger than S once liquidity/quality is weighed, so held S rather than churn. Crypto check (mark vs prior-close open): BTC -0.72%, ETH -0.35%, SOL +1.55%, XRP -1.82% -- SOL positive but cash ($0.101422) is far below any order minimum, so no crypto trade possible regardless. No trade. Cash $0.101422, position S 1.803346 sh @ $39.5705 = $71.36 -> ~$71.46 sleeve value."
+    "previous_report_date": "2026-12-31T15:47Z",
+    "last_action": "2026-12-31T15:47Z (10:47am ET Thu 12/31): Regular session open -- reconciled first: equity positions matched ledger exactly (S 1.803346 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions either sleeve, no discrepancy. Ran saved momentum scan (scan_id 635df848-8a65-409f-a7d8-32a85e1e09d8): 9 matches. S itself: 1W +12.24%, mktcap $13.7B, but relvol only 0.14 and down -1.55% today. FCX stood out as clearly stronger: 1W +10.79% (still >8% threshold), mktcap $71.8B (5x S's, much higher quality/liquidity), avgvol(10d) 10.67M, and relative volume 2.41 (real volume confirmation, vs S's 0.14) plus +13.33% today -- active breakout with participation, not a marginal difference. Rotated: sold S 1.803346 sh @ avg $38.73 = $69.8436, bought FCX $69.84 notional @ avg $56.675 = 1.232289 sh. Crypto check (mark vs prior-close open): BTC -2.15%, ETH -1.56%, SOL -1.82%, XRP -2.95% -- all negative, no crypto trade. Cash $0.10501258, position FCX 1.232289 sh @ $56.69 = $69.86 -> ~$69.96 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
