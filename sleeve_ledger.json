@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 69.88,
-    "previous_report_date": "2026-12-31T20:46Z",
-    "last_action": "2026-12-31T20:46Z (3:46pm ET Thu 12/31): Regular session open -- reconciled first: equity positions matched ledger exactly (FCX 1.232289 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions either sleeve, no discrepancy. Re-ran saved momentum scan (scan_id 635df848-8a65-409f-a7d8-32a85e1e09d8): 12 matches. Held FCX still qualifies and stands out: 1W +10.62%, today +13.16%, mktcap $71.79B (largest/most liquid in the list), avgvol(10d) 10.67M, relative volume 4.59 (strong confirmation). TGB had stronger momentum (+24.01%/+17.70%, relvol 8.23) but mktcap only $2.13B (barely above the $2B floor, thin/speculative) -- same as prior runs, not clearly superior risk-adjusted vs FCX's dominant liquidity/size. HBM (+13.05%/+9.66%, mktcap $8.16B, relvol 2.83) also solid but smaller/less liquid than FCX -- not a clear rotation case. OKTA/CVLT/RBRK/TENB/NTSK/S/AVPT/BB/NLST showed negative or near-zero today's change and low relative volume (0.32-0.87) despite 1W gains -- stale momentum. Held, no trade (also: cash $0.10501258 is below any tradable size regardless). Crypto check (mark vs prior-close open): BTC -4.16%, ETH -3.79%, SOL -3.34%, XRP -4.13% -- all negative, no crypto trade. Cash $0.10501258, position FCX 1.232289 sh @ $56.62 = $69.77 -> ~$69.88 sleeve value."
+    "previous_report_value": 69.48,
+    "previous_report_date": "2026-12-31T21:46Z",
+    "last_action": "2026-12-31T21:46Z (4:46pm ET Thu 12/31): Regular session CLOSED (market closed 4:00pm ET; now in after-hours 4-8pm ET window) -- skipped stock scanning/trading per rules. Reconciled first: equity positions matched ledger exactly (FCX 1.232289 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions either sleeve, no discrepancy. Held FCX: today's regular-session move was strongly positive (+12.49% vs prior close $50.03, last price $56.28-56.30 after-hours) -- consistent with the 3:46pm scan confirming it as the strongest qualifying momentum name; no equity trading possible/needed now anyway. Crypto check (mark vs prior-close/midnight-ET open): BTC -3.73%, ETH -3.04%, SOL -2.22%, XRP -3.58% -- all negative, no crypto trade. Held, no trade (cash $0.10501258 is below any tradable size regardless). Cash $0.10501258, position FCX 1.232289 sh @ $56.2985 (last non-reg trade) = $69.38 -> ~$69.48 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
