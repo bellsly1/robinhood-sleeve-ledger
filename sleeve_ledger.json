@@ -27,8 +27,8 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 66.73,
-    "previous_report_date": "2026-12-30T22:15Z",
-    "last_action": "2026-12-30T22:15Z (5:15pm ET Wed 12/30): After regular market hours (session is 4:00-8:00pm ET after-hours; equity scan/trading skipped per rule) -- reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; S 1.803346 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Held BAC's RSI(14,1d) = 48.83 -- still below the ~55 reversion threshold, so reversion not complete and no profit-take; no new stock scan run outside market hours. Re-ran saved majors-only crypto scan (scan_id dc33a54f-c0fb-45a5-8ee2-5473249270fd; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh @ $46.7399 (after-hours last) = $66.627 -> ~$66.73 sleeve value."
+    "previous_report_value": 66.59,
+    "previous_report_date": "2026-12-31T04:15Z",
+    "last_action": "2026-12-31T04:15Z (11:15pm ET Wed 12/30): After regular market hours (session is overnight 8:00pm-7:00am ET; equity scan/trading skipped per rule) -- reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; S 1.803346 sh sleeve_momentum, untouched), zero crypto positions, no discrepancy. Held BAC's RSI(14,1d) = 49.16 -- still below the ~55 reversion threshold, so reversion not complete and no profit-take; no new stock scan run outside market hours. Re-ran saved majors-only crypto scan (scan_id dc33a54f-c0fb-45a5-8ee2-5473249270fd; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive. No trade. Cash $0.107132, position BAC 1.425488 sh @ $46.64 (last) = $66.4848 -> ~$66.59 sleeve value."
   }
 }
