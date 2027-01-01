@@ -13,8 +13,8 @@
       }
     ],
     "previous_report_value": 69.26,
-    "previous_report_date": "2027-01-01T01:46Z",
-    "last_action": "2027-01-01T01:46Z (8:46pm ET Thu 12/31): Overnight session (8pm-7am ET; regular market closed 4:00pm, after-hours closed 8:00pm) -- skipped stock scanning/trading per rules, no equity trading possible. Reconciled first: equity positions matched ledger exactly (FCX 1.232289 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions either sleeve, no discrepancy. Held FCX (still the only position; last non-reg trade $56.1167 vs prior close $50.03). Crypto check (mark vs midnight-ET open): BTC -4.20%, ETH -3.67%, SOL -3.09%, XRP -4.06% -- all negative, no crypto trade. Held, no trade (cash $0.10501258 is below any tradable size regardless). Cash $0.10501258, position FCX 1.232289 sh @ $56.1167 (last non-reg trade) = $69.1520 -> ~$69.26 sleeve value."
+    "previous_report_date": "2027-01-01T02:46Z",
+    "last_action": "2027-01-01T02:46Z (9:46pm ET Thu 12/31): Outside all listed sessions (after-hours ended 8:00pm ET; next session is pre-market 1/4, since 1/1 is New Year's Day holiday and 1/2-1/3 is the weekend) -- skipped stock scanning/trading per rules, no equity trading possible. Reconciled first: equity positions matched ledger exactly (FCX 1.232289 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions either sleeve, no discrepancy. Held FCX (still the only position; last non-reg trade $56.1167 vs prior close $50.03). Crypto check (mark vs prior-close open): BTC -4.11%, ETH -3.36%, SOL -2.31%, XRP -3.78% -- all negative, no crypto trade. Held, no trade (cash $0.10501258 is below any tradable size regardless). Cash $0.10501258, position FCX 1.232289 sh @ $56.1167 (last non-reg trade) = $69.1520 -> ~$69.26 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
