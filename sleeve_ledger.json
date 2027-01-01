@@ -28,7 +28,7 @@
       }
     ],
     "previous_report_value": 66.15,
-    "previous_report_date": "2027-01-01T06:15Z",
-    "last_action": "2027-01-01T06:15Z (1:15am ET Fri 1/1): New Year's Day holiday -- market closed all day (not a trading day; next trading day 2027-01-04). Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; FCX 1.232289 sh sleeve_momentum, untouched), zero crypto positions either sleeve, no discrepancy. Regular market closed so skipped stock scanning/trading per rules. Checked held BAC's RSI anyway: 44.91 (14,1d) -- below the ~55 reversion threshold, so held, no equity trade possible regardless. Ran saved majors-only crypto scan (scan_id 9806bff0-6e68-4214-bfdd-3740e5405ab4; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive, no crypto trade. No trade. Cash $0.107132, position BAC 1.425488 sh @ $46.33 (last non-reg trade) = $66.04 -> ~$66.15 sleeve value."
+    "previous_report_date": "2027-01-01T13:15Z",
+    "last_action": "2027-01-01T13:15Z (8:15am ET Fri 1/1): New Year's Day holiday -- market closed all day (not a trading day; next trading day 2027-01-04). Reconciled first: equity positions matched ledger exactly (BAC 1.425488 sh sleeve_quant; FCX 1.232289 sh sleeve_momentum, untouched), zero crypto positions either sleeve, no discrepancy. Regular market closed so skipped stock scanning/trading per rules. Checked held BAC's RSI anyway: 43.66 (14,1d) -- below the ~55 reversion threshold, so held, no equity trade possible regardless. Ran saved majors-only crypto scan (scan_id 9806bff0-6e68-4214-bfdd-3740e5405ab4; BTC/ETH/SOL/XRP/ADA/LINK/AVAX/LTC/BCH/DOGE, RSI(14,1d)<30): 0 matches -- crypto signal inactive, no crypto trade. No trade. Cash $0.107132, position BAC 1.425488 sh @ $46.33 (last non-reg trade) = $66.04 -> ~$66.15 sleeve value."
   }
 }
