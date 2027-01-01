@@ -12,9 +12,9 @@
         "asset_class": "equity"
       }
     ],
-    "previous_report_value": 69.45,
-    "previous_report_date": "2026-12-31T23:46Z",
-    "last_action": "2026-12-31T23:46Z (6:46pm ET Thu 12/31): After-hours session (4-8pm ET window; regular market closed 4:00pm) -- skipped stock scanning/trading per rules, just noting current equity holding. Reconciled first: equity positions matched ledger exactly (FCX 1.232289 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions either sleeve, no discrepancy. Held FCX (still the strongest qualifying momentum name per the 3:46pm regular-session scan; today's regular close +12.49% vs prior close $50.03) -- no equity trading possible anyway outside regular hours. Crypto check (mark vs prior-close/midnight-ET open): BTC -4.03%, ETH -3.14%, SOL -2.83%, XRP -4.04% -- all negative, no crypto trade. Held, no trade (cash $0.10501258 is below any tradable size regardless). Cash $0.10501258, position FCX 1.232289 sh @ $56.28 (last non-reg trade) = $69.35 -> ~$69.45 sleeve value."
+    "previous_report_value": 69.44,
+    "previous_report_date": "2027-01-01T00:46Z",
+    "last_action": "2027-01-01T00:46Z (7:46pm ET Thu 12/31): After-hours session (4-8pm ET window; regular market closed 4:00pm) -- skipped stock scanning/trading per rules, just noting current equity holding. Reconciled first: equity positions matched ledger exactly (FCX 1.232289 sh sleeve_momentum; BAC 1.425488 sh sleeve_quant, untouched), zero crypto positions either sleeve, no discrepancy. Held FCX (still the only position; today's regular close +12.49% vs prior close $50.03) -- no equity trading possible anyway outside regular hours. Crypto check (mark vs midnight-ET open): BTC -4.16%, ETH -3.11%, SOL -2.44%, XRP -3.87% -- all negative, no crypto trade. Held, no trade (cash $0.10501258 is below any tradable size regardless). Cash $0.10501258, position FCX 1.232289 sh @ $56.2667 (last non-reg trade) = $69.3368 -> ~$69.44 sleeve value."
   },
   "sleeve_quant": {
     "label": "Quant Mean-Reversion",
